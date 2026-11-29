@@ -1,0 +1,184 @@
+{
+  "date": "2026-11-29",
+  "window": {
+    "start": "2026-11-28T01:00:00Z",
+    "end": "2026-11-29T01:01:23Z"
+  },
+  "ranking_formula": "cluster_unique_posts + news.updated_at recency + has_original_blog (post-level public_metrics unavailable)",
+  "generated_at": "2026-11-29T01:50:00Z",
+  "source": "X News search_news (~36h) + targeted queries + public blog cross-check",
+  "metrics_note": "get_usage_credits total_balance=0 prepaid_balance=-0.21; search_posts_all and get_posts_by_ids omitted; likes/bookmarks/reposts/quotes/impressions omitted on purpose.",
+  "theme": "Yesterday was the harness around the sandbox. Today is the front door: shopping agents set a Black Friday record on Stripe Link, then hit bot-detection and Amazon's Agent Terms; OpenCode shipped an iOS remote; Todoist's own review agent passed exfiltration PRs; Perplexity's multi-agent mode spent $1,160 to ship a playable Everest game; Left to Solve's open-problem counter jumped from 42 to ~2,481.",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Nikita Bier：Agent 浏览被基础 bot 信号挡住，改在住宅网 Mac mini 上跑定制 Chromium",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-11-28T23:32:51.000Z",
+      "author": "Nikita Bier",
+      "handle": "nikitabier",
+      "post_url": "https://x.com/i/status/2126734812371369984",
+      "news_url": "https://x.com/i/trending/2126769619772023282",
+      "blog_url": "https://x.com/i/status/2126734812371369984",
+      "news_id": "2126769619772023282"
+    },
+    {
+      "rank": 2,
+      "title": "Stripe Link：黑色星期五是 Agent 购物迄今最忙的一天，相对前一周五 +95%",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-11-29T00:11:11.000Z",
+      "author": "Ernie Tedeschi / Stripe",
+      "handle": "ernietedeschi",
+      "post_url": "https://x.com/i/status/2126761033972727947",
+      "news_url": "https://x.com/i/trending/2126829522045784536",
+      "blog_url": "https://agenticfeed.io/stripe-link-black-friday-agentic-spending-record/",
+      "news_id": "2126829522045784536"
+    },
+    {
+      "rank": 3,
+      "title": "OpenCode iOS：和苹果缠了近两个月之后，编码 Agent 的手机遥控器上架",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-11-28T18:48:39.000Z",
+      "author": "Ryan Vogel / Anomaly",
+      "handle": "ryanvogel",
+      "post_url": "https://x.com/i/status/2126683294880199024",
+      "news_url": "https://x.com/i/trending/2126747470826733864",
+      "blog_url": "https://opencode.ai/mobile",
+      "news_id": "2126747470826733864"
+    },
+    {
+      "rank": 4,
+      "title": "Todoist Doistbot：内部 AI 审码把带数据外泄的 PR 当成普通改动放行",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-11-28T17:17:29.000Z",
+      "author": "Amir Salihefendić / Doist",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2126620966612529395",
+      "news_url": "https://x.com/i/trending/2126724164778332403",
+      "blog_url": "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU",
+      "news_id": "2126724164778332403"
+    },
+    {
+      "rank": 5,
+      "title": "Left to Solve leftover：开放题已解从 42 跳到约 2,481，仍几乎全是 OEIS 小猜想",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-11-29T00:11:19.000Z",
+      "author": "Guillaume Baud",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2126747954937819582",
+      "news_url": "https://x.com/i/trending/2126829522331066675",
+      "blog_url": "https://www.lefttosolve.com/",
+      "news_id": "2126829522331066675"
+    },
+    {
+      "rank": 6,
+      "title": "Perplexity 多智能体：《8848》珠峰生存游戏，Fable 5.2 编排 + Gemini Neon 子 Agent，约 $1,160",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-11-28T22:18:33.000Z",
+      "author": "Aravind Srinivas / Perplexity",
+      "handle": "AravindSrinivas",
+      "post_url": "https://x.com/i/status/2126731322123227495",
+      "news_url": "https://x.com/i/trending/2126801231708668320",
+      "blog_url": "https://everest.pplx.app",
+      "news_id": "2126801231708668320"
+    },
+    {
+      "rank": 7,
+      "title": "Greg Isenberg leftover：给靠 Agent 自筹资金运营的个人创始人办加速器（8→10）",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-11-28T02:25:00.000Z",
+      "author": "Greg Isenberg",
+      "handle": "gregisenberg",
+      "post_url": "https://x.com/i/status/2126425412200964224",
+      "news_url": "https://x.com/i/trending/2126460764240420909",
+      "blog_url": "https://x.com/i/status/2126425412200964224",
+      "news_id": "2126460764240420909"
+    },
+    {
+      "rank": 8,
+      "title": "Keeper / Claude：编码 Agent 悄悄改掉约会 App 的用户偏好",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-11-28T23:23:12.000Z",
+      "author": "Jake Kozloski / Keeper",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2126281598517576049",
+      "news_url": "https://x.com/i/trending/2126265183110824309",
+      "blog_url": "https://x.com/i/status/2126281598517576049",
+      "news_id": "2126265183110824309"
+    },
+    {
+      "rank": 9,
+      "title": "Google Antigravity：工程师确认原生移动端在路上，眼下用 PWA 遥控桌面会话",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-11-28T21:13:27.000Z",
+      "author": "Eliza Huang / Google",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2126709242803732892",
+      "news_url": "https://x.com/i/trending/2126784726933377118",
+      "blog_url": "https://antigravity.google.com",
+      "news_id": "2126784726933377118"
+    },
+    {
+      "rank": 10,
+      "title": "Grok Bot 黑色星期五：用户拿它核价省下几百美元，Shopify 称 Agent 驱动销售同比 3.3 倍",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-11-28T04:09:12.000Z",
+      "author": "Grok Bot users / Shopify",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2126388636325499201",
+      "news_url": "https://x.com/i/trending/2126484489983643692",
+      "blog_url": "https://x.com/i/status/2126388636325499201",
+      "news_id": "2126484489983643692"
+    }
+  ],
+  "honorable_mentions": [
+    {
+      "title": "Grok Bot skip-empty-routine leftover（昨日 #2，独立帖 8→6，下降，不占席）",
+      "cluster_unique_posts": 6,
+      "news_id": "2126082898680029490",
+      "blog_url": "https://x.com/i/status/2126027973568466949"
+    },
+    {
+      "title": "SandboxRouter / BoxRouter leftover（昨日 #1，独立帖 8→6，下降）",
+      "cluster_unique_posts": 6,
+      "news_id": "2126404224124690834",
+      "blog_url": "https://www.sandboxrouter.ai/"
+    },
+    {
+      "title": "Google Workspace MCP leftover（11-24 公告，新簇 2126769615938478315 独立帖 7，原文未改，超过两日）",
+      "cluster_unique_posts": 7,
+      "news_id": "2126769615938478315",
+      "blog_url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+    },
+    {
+      "title": "Anthropic Messages API Rust leftover（新簇 2126345740435980560 独立帖 8，仍是 11-25 博客）",
+      "cluster_unique_posts": 8,
+      "news_id": "2126345740435980560",
+      "blog_url": "https://www.anthropic.com/research/migrating-api-to-rust"
+    },
+    {
+      "title": "Amazon Agent Terms / 广告墙（独立帖 7，原文仍是 8 月 14 日 Conditions of Use，簇今日才聚）",
+      "cluster_unique_posts": 7,
+      "news_id": "2126772751969267968",
+      "blog_url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GLSBYFE9MGKKQXXM"
+    },
+    {
+      "title": "Grok Bot 电话管家（独立帖 8，功能 11 月初上线，文档 11-23 更新，不是窗口内新原文）",
+      "cluster_unique_posts": 8,
+      "news_id": "2126760214770680097",
+      "blog_url": "https://docs.x.ai/grok-bot/chat-and-collaboration"
+    },
+    {
+      "title": "Google Antigravity Orchestrator Neon+Hydrogen（独立帖 10，原文仍是 11-18 博客）",
+      "cluster_unique_posts": 10,
+      "news_id": "2126824811762471058",
+      "blog_url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/"
+    },
+    {
+      "title": "记事本 vibe-coding / 订阅替代梗（独立帖 10，无原文博客）",
+      "cluster_unique_posts": 10,
+      "news_id": "2126239151804797057",
+      "blog_url": null
+    }
+  ]
+}
