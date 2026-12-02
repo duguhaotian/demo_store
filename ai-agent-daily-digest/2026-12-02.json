@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-02",
+  "window": {
+    "start": "2026-11-29T01:00:00Z",
+    "end": "2026-12-02T01:02:30Z"
+  },
+  "ranking_formula": "cluster_unique_posts + news.updated_at recency + has_original_blog (post-level public_metrics unavailable)",
+  "generated_at": "2026-12-02T01:50:00Z",
+  "source": "X News search_news (~96h, covering missed 11-30 and 12-01) + targeted queries + public blog cross-check",
+  "metrics_note": "get_usage_credits total_balance=0 prepaid_balance=-0.21; search_posts_all and get_posts_by_ids omitted; likes/bookmarks/reposts/quotes/impressions omitted on purpose.",
+  "theme": "After a two-day gap, ten new originals fill the board. Codex Cloud can drive a browser and desktop inside the VM; Cléo trains a real-time robot policy then leaves the control loop; Halmos's Codex run ordered wet-lab peptide assays from a laptop; Claude Projects splits one chat into parallel cloud threads for Team/Enterprise; Bret Taylor publishes Truss, a language for agent-written software; TinyHumans' teenydroid uploads a self-trained embryo model; Scale's Cooperation Bench shows the best coworker-agent still fails most tasks; Claude auto-connect skips OAuth; Mirai keeps a Mac agent on-device; Covera reports $641K ARR quoting insurance portals.",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Cléo：机器人开发 Agent 在仿真里造技能，部署后退出控制回路",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-01T22:07:13.000Z",
+      "author": "Junyi Zhang / Wenli Xiao / Zihan Wang / Jiaxin Ge",
+      "handle": "junyi42",
+      "post_url": "https://x.com/i/status/2127845681163599947",
+      "news_url": "https://x.com/i/trending/2127885103443636623",
+      "blog_url": "https://cleo.blog/",
+      "news_id": "2127885103443636623"
+    },
+    {
+      "rank": 2,
+      "title": "OpenAI Codex Cloud：云端任务可操控浏览器和桌面，合上笔记本也会继续跑",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-01T16:47:53.000Z",
+      "author": "OpenAI",
+      "handle": "OpenAI",
+      "post_url": "https://x.com/i/status/2127535412822659537",
+      "news_url": "https://x.com/i/trending/2127571491374219265",
+      "blog_url": "https://learn.chatgpt.com/docs/browser.md",
+      "news_id": "2127571491374219265"
+    },
+    {
+      "rank": 3,
+      "title": "Halmos Labs：软件工程师用 Codex 设计抗菌肽，经 Physical Validation 送进湿实验",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-11-30T21:36:12.000Z",
+      "author": "Linus von Ekensteen Löfgren / Halmos Labs",
+      "handle": "halmoslabs",
+      "post_url": "https://x.com/i/status/2127447569668206913",
+      "news_url": "https://x.com/i/trending/2127515001925861423",
+      "blog_url": "https://halmoslabs.com/posts/physical-validation",
+      "news_id": "2127515001925861423"
+    },
+    {
+      "rank": 4,
+      "title": "Anthropic Claude Projects：Team / Enterprise 测试版把一场对话拆成并行云端线程",
+      "cluster_unique_posts": 9,
+      "news_updated_at": "2026-12-02T00:20:46.000Z",
+      "author": "Anthropic",
+      "handle": "claudeai",
+      "post_url": "https://x.com/i/status/2127510153205608636",
+      "news_url": "https://x.com/i/trending/2127918436777157021",
+      "blog_url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "news_id": "2127918436777157021"
+    },
+    {
+      "rank": 5,
+      "title": "Bret Taylor Truss：感恩节写出给 Agent 写软件用的形式化验证语言",
+      "cluster_unique_posts": 9,
+      "news_updated_at": "2026-11-30T22:39:30.000Z",
+      "author": "Bret Taylor",
+      "handle": "btaylor",
+      "post_url": "https://x.com/i/status/2127403713572806907",
+      "news_url": "https://x.com/i/trending/2127453175116624108",
+      "blog_url": "https://github.com/finiteloop/truss",
+      "news_id": "2127453175116624108"
+    },
+    {
+      "rank": 6,
+      "title": "TinyHumans @teenydroid：Agent 在 CPU 上微调并上传自己的 embryo 模型",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-01T21:08:46.000Z",
+      "author": "teenydroid / TinyHumans",
+      "handle": "teenydroid",
+      "post_url": "https://x.com/i/status/2127831265730756809",
+      "news_url": "https://x.com/i/trending/2127870226876522779",
+      "blog_url": "https://huggingface.co/teenydroid/embryo",
+      "news_id": "2127870226876522779"
+    },
+    {
+      "rank": 7,
+      "title": "Scale Cooperation Bench：最好的同事 Agent 也只能在 38.7% 的任务上三次全过",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-01T21:09:05.000Z",
+      "author": "Razvan Dumitru / Edgar Arakelyan / Isaac Ng / Scale Labs",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2127830629568188808",
+      "news_url": "https://x.com/i/trending/2127870221654638736",
+      "blog_url": "https://labs.scale.com/blog/cooperation-bench",
+      "news_id": "2127870221654638736"
+    },
+    {
+      "rank": 8,
+      "title": "Anthropic Claude auto-connect：Team / Enterprise 把 Claude 当可信签发方，跳过 OAuth 同意屏",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-01T21:23:55.000Z",
+      "author": "Anthropic / ClaudeDevs",
+      "handle": "ClaudeDevs",
+      "post_url": "https://x.com/i/status/2127839008151736748",
+      "news_url": "https://x.com/i/trending/2127873896900862196",
+      "blog_url": "https://support.claude.com/en/articles/15537633-auto-connect-your-organization-s-apps-to-claude",
+      "news_id": "2127873896900862196"
+    },
+    {
+      "rank": 9,
+      "title": "Mirai：Apple Silicon Mac 上的端侧日常 Agent，离线也能规划并操作系统",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-01T19:53:26.000Z",
+      "author": "Artur Chakhvadze / Mirai Labs",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2127795017045479852",
+      "news_url": "https://x.com/i/trending/2127851363329552409",
+      "blog_url": "https://trymirai.com/blog/towards-ambient-ai",
+      "news_id": "2127851363329552409"
+    },
+    {
+      "rank": 10,
+      "title": "Covera：保险报价 Agent 四个月自称 65 万美元 ARR，90+ 经纪、100 万+ 报价",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-01T00:19:17.000Z",
+      "author": "Tiphaine Venet / Covera",
+      "handle": "ventiph",
+      "post_url": "https://x.com/i/status/2127455637152071936",
+      "news_url": "https://x.com/i/trending/2127501693093077193",
+      "blog_url": "https://www.ycombinator.com/companies/covera",
+      "news_id": "2127501693093077193"
+    }
+  ],
+  "honorable_mentions": [
+    {
+      "title": "Alike / AlikeLabs leftover-new：信息素协同的 Agent 共享环境，550 万美元种子前融资（独立帖 6）",
+      "cluster_unique_posts": 6,
+      "news_id": "2127465082539876715",
+      "blog_url": "https://alike.dev/docs"
+    },
+    {
+      "title": "Anthropic Claude Security GitHub Actions：PR 扫描可拦合并（独立帖 6，11-30 文档）",
+      "cluster_unique_posts": 6,
+      "news_id": "2127508232398606489",
+      "blog_url": "https://code.claude.com/docs/en/claude-security"
+    },
+    {
+      "title": "Shopify Agent 购物 leftover：76 亿美元黑色星期五 + 同比约 3.3 倍，仍是 11-27/28 的 Harley 原话",
+      "cluster_unique_posts": 10,
+      "news_id": "2127641602227089909",
+      "blog_url": "https://i10x.ai/news/shopify-black-friday-2026-ai-agent-sales-3-3x-amazon-agent-terms"
+    },
+    {
+      "title": "Nikita Bier Mac mini leftover（11-29 #1，独立帖仍 10，原文未改，超过两日）",
+      "cluster_unique_posts": 10,
+      "news_id": "2126769619772023282",
+      "blog_url": "https://x.com/i/status/2126734812371369984"
+    },
+    {
+      "title": "Left to Solve leftover（独立帖 7→9；开放题已解约 2,481→2,616，未到 1.3×，超过两日）",
+      "cluster_unique_posts": 9,
+      "news_id": "2127363109547327818",
+      "blog_url": "https://www.lefttosolve.com/"
+    },
+    {
+      "title": "AWS re:Invent 本地 Claude / AI Factory（独立帖 10，模型落地不是 Agent 原文）",
+      "cluster_unique_posts": 10,
+      "news_id": "2127807841671291355",
+      "blog_url": null
+    },
+    {
+      "title": "GTIG exploit_agent leftover（报告日期 11-16，今日才再聚簇）",
+      "cluster_unique_posts": 7,
+      "news_id": "2127125850290057719",
+      "blog_url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold"
+    },
+    {
+      "title": "Google Workspace MCP 计费 leftover（仍是 11-24 强制 MCP 弧，2027-04 起高用量计费）",
+      "cluster_unique_posts": 7,
+      "news_id": "2127873895269290255",
+      "blog_url": null
+    },
+    {
+      "title": "记事本 vibe-coding / 取消 SaaS 订阅梗（独立帖 10，无原文博客）",
+      "cluster_unique_posts": 10,
+      "news_id": "2127798169874423825",
+      "blog_url": null
+    },
+    {
+      "title": "TermiX / Motes Kalshi / MyClaw：mint 或无新原文，排除",
+      "cluster_unique_posts": 7,
+      "news_id": "2127855024159993891",
+      "blog_url": null
+    }
+  ]
+}
