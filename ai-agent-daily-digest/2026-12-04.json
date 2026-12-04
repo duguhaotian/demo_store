@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-04",
+  "window": {
+    "start": "2026-12-03T01:02:00Z",
+    "end": "2026-12-04T01:00:47Z"
+  },
+  "ranking_formula": "cluster_unique_posts + news.updated_at recency + has_original_blog (post-level public_metrics unavailable)",
+  "generated_at": "2026-12-04T01:45:00Z",
+  "source": "X News search_news (~48h) + targeted queries + public blog cross-check",
+  "metrics_note": "get_usage_credits total_balance=0 prepaid_balance=-0.21; search_posts_all, get_posts_by_ids and get_news omitted (402 credits depleted); likes/bookmarks/reposts/quotes/impressions omitted on purpose. Unique counts are distinct post_id in each search_news cluster (capped at 10).",
+  "theme": "Yesterday asked whether agents can improve themselves and whether the web is built for them. Today asks whether they can finish a real job, and whether they will investigate you. Scope's database AX bench says most providers fail signup/migrate/pay; Rox/Snorkel RevenueBench fully-passes at most 30.5% of sales tasks; Eternal opens its internal agent OS; Google spreads Gemini Tasks free to 190 countries; Cognition marks Devin at $78B; Forma ships a 1.7MB Rust kernel for 3D agents; Hatchery says don't compress memory; Endor Labs turns a pentest agent's target page into RCE; Perplexity blocks a Cairn autonomous attacker; Paleka's profiling agent matches investigators at 18× lower cost.",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Scope 数据库 AX 评测：18 套 Agent × 42 家供应商，Prisma Postgres 83.1%，全场平均只有 12.8%",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-03T23:24:08.000Z",
+      "author": "Anand Paj / TryScope",
+      "handle": "anandPa94",
+      "post_url": "https://x.com/i/status/2128572845785547031",
+      "news_url": "https://x.com/i/trending/2128628553596162478",
+      "blog_url": "https://www.tryscope.com/blog/can-ai-agents-sign-up-and-use-your-database",
+      "news_id": "2128628553596162478"
+    },
+    {
+      "rank": 2,
+      "title": "RevenueBench：销售 Agent 36 项端到端任务，最好的模型也只有 30.5% 全过",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-03T22:17:26.000Z",
+      "author": "Taeuk Kang / Rox + Snorkel AI",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128590620973486121",
+      "news_url": "https://x.com/i/trending/2128611861323038738",
+      "blog_url": "https://www.rox.com/articles/revenue-bench",
+      "news_id": "2128611861323038738"
+    },
+    {
+      "rank": 3,
+      "title": "Eternal 把内部 Agent 操作系统 Ether 对外开放：3363 人建了 5000+ 应用/工作流/Agent",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-03T14:36:11.000Z",
+      "author": "Deepinder Goyal / Team Ether",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128141210326081700",
+      "news_url": "https://x.com/i/trending/2128173212467085575",
+      "blog_url": "https://www.ether.dev/blogs/introducing-ether/",
+      "news_id": "2128173212467085575"
+    },
+    {
+      "rank": 4,
+      "title": "Google Gemini Tasks 免费铺到 190 个国家和地区：从聊天切到任务，后台自己跑完",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-03T13:24:18.000Z",
+      "author": "Google / Gemini",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128202754875441383",
+      "news_url": "https://x.com/i/trending/2128259088664367318",
+      "blog_url": "https://blog.google/intl/en-mena/product-updates/explore-get-answers/tasks-in-gemini-now-available-to-all-gemini-users-in-mena-at-no-cost/",
+      "news_id": "2128259088664367318"
+    },
+    {
+      "rank": 5,
+      "title": "Forma：给 3D Agent 换掉 953MB 无头 Blender，原生约 1.7MB，冷启动约 77×",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-04T00:32:35.000Z",
+      "author": "WrongNebula",
+      "handle": "WrongNebula",
+      "post_url": "https://x.com/i/status/2128203228391395390",
+      "news_url": "https://x.com/i/trending/2128301350027252222",
+      "blog_url": "https://github.com/wrong-nebula/forma",
+      "news_id": "2128301350027252222"
+    },
+    {
+      "rank": 6,
+      "title": "Cognition 估值 780 亿美元：Devin 日合并 PR +95%，年化收入跑到 14 亿美元以上",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-03T22:17:38.000Z",
+      "author": "The Cognition Team",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128555235354292489",
+      "news_url": "https://x.com/i/trending/2128568071681945906",
+      "blog_url": "https://cognition.com/blog/cognition-at-78b",
+      "news_id": "2128568071681945906"
+    },
+    {
+      "rank": 7,
+      "title": "Hatchery：Agent 记忆别压缩，让它 SQL / 全文检索自己的原始事件日志",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-03T17:08:36.000Z",
+      "author": "Arjun Kumar",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128481483115421836",
+      "news_url": "https://x.com/i/trending/2128534044686066019",
+      "blog_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "news_id": "2128534044686066019"
+    },
+    {
+      "rank": 8,
+      "title": "Endor Labs：目标网页一句话就能让 pentest Agent ARTEX 在自己的机器上执行命令",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-03T16:46:04.000Z",
+      "author": "Peyton Kennedy / Endor Labs",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128471906504642701",
+      "news_url": "https://x.com/i/trending/2128528422049821154",
+      "blog_url": "https://www.endorlabs.com/learn/aartex-ai-pentest-agent-prompt-injection-rce-ghsa-9fqx-7xv3-gj58",
+      "news_id": "2128528422049821154"
+    },
+    {
+      "rank": 9,
+      "title": "Perplexity 挡住持续两周的自主 Agent 攻击：Cairn 要的是 Bedrock 凭证，一层都没进去",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-04T00:09:27.000Z",
+      "author": "Perplexity Security",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128185898470908147",
+      "news_url": "https://x.com/i/trending/2128639345284292620",
+      "blog_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "news_id": "2128639345284292620"
+    },
+    {
+      "rank": 10,
+      "title": "Paleka 等：公开网页 profiling Agent 比职业调查员便宜 18 倍，召回 78% 对 55%",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-03T23:44:36.000Z",
+      "author": "Daniel Paleka / Simon Lermen / Florian Tramèr 等",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128576749609062487",
+      "news_url": "https://x.com/i/trending/2128633913266327838",
+      "blog_url": "https://arxiv.org/abs/2612.02638",
+      "news_id": "2128633913266327838"
+    }
+  ],
+  "honorable_mentions": [
+    {
+      "title": "FantasticML：48 道 2026 年 ML 前沿题，Fable 5.2 在 34/48 上超过人类 SOTA（独立帖 7）",
+      "cluster_unique_posts": 7,
+      "news_id": "2128622667909456139",
+      "blog_url": "https://fantastic-ml.com/about/"
+    },
+    {
+      "title": "ShellBench 12 月更新：19 模型 × 5 harness，Astra 仍 62.5%，安全失败 14430/84600（独立帖 7）",
+      "cluster_unique_posts": 7,
+      "news_id": "2128550699122438355",
+      "blog_url": "https://openclaw.ai/blog/shellbench-december-update/"
+    },
+    {
+      "title": "SpreadsheetBench 2 Verified：247 道专家审过的表格任务，Fable 5.2 70.04%（独立帖 7）",
+      "cluster_unique_posts": 7,
+      "news_id": "2128534041435439169",
+      "blog_url": "https://spreadsheetbench.github.io/"
+    },
+    {
+      "title": "Decagon Arcus + adherence-bench：客服 Agent 跟流程 75.6%，中位 1.55 秒（独立帖 6）",
+      "cluster_unique_posts": 6,
+      "news_id": "2128584749061230647",
+      "blog_url": "https://decagon.ai/blog/arcus-and-adherence-bench"
+    },
+    {
+      "title": "Nous Hermes OpenShell 沙箱插件 beta：Win11 MXC / Linux Docker，密钥留在宿主机（独立帖 6）",
+      "cluster_unique_posts": 6,
+      "news_id": "2128622667607441708",
+      "blog_url": "https://hermes-agent.nousresearch.com/marketplace/openshell"
+    },
+    {
+      "title": "TanStack Oracles：给编码 Agent 写行为定律，已在 100+ 仓库挖到 bug（独立帖 6）",
+      "cluster_unique_posts": 6,
+      "news_id": "2128644832344117550",
+      "blog_url": "https://tanstack.com/blog/introducing-tanstack-oracles"
+    },
+    {
+      "title": "Blink Pixel：多人 AI 员工，有自己的邮箱和电脑，按完成工作扣积分（独立帖 6）",
+      "cluster_unique_posts": 6,
+      "news_id": "2128522710649016351",
+      "blog_url": "https://blink.new/agents"
+    },
+    {
+      "title": "OpenAI Dots leftover 爬升（昨日荣誉席独立帖 6→10，12-02 官方博文未改）",
+      "cluster_unique_posts": 10,
+      "news_id": "2128144253650084170",
+      "blog_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+      "title": "Scale RSI Bench leftover（昨日 #1，独立帖 10→6）",
+      "cluster_unique_posts": 6,
+      "news_id": "2128237569276104804",
+      "blog_url": "https://labs.scale.com/blog/rsi-bench"
+    },
+    {
+      "title": "NebuSec ArtexPot leftover（昨日 #2，独立帖仍 10，蜜罐原文未改；今日席位给 Endor 的另一篇 ARTEX RCE）",
+      "cluster_unique_posts": 10,
+      "news_id": "2127736325516275984",
+      "blog_url": "https://nebusec.ai/research/artexpot/"
+    }
+  ]
+}
