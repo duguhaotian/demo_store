@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-05",
+  "window": {
+    "start": "2026-12-04T01:00:00Z",
+    "end": "2026-12-05T01:00:41Z"
+  },
+  "ranking_formula": "cluster_unique_posts + news.updated_at recency + original blog; new originals beat leftovers; leftovers need ~>=1.3x unique climb",
+  "generated_at": "2026-12-05T01:45:00Z",
+  "source": "X News search_news (~48h) + targeted queries + original blog verification",
+  "metrics_note": "get_usage_credits total_balance=0 prepaid_balance=-0.21; search_posts_all/get_posts_by_ids/get_news returned 402; unique post_id counts capped at 10 by News API",
+  "theme": "agents in the wild — shop (Clarity), leak (Alibaba CLI), simulated crime (Coke), pretrain (PreTrainBench), wiki (Linear), IaC (Terraform), live search (Epochal), robot base (FAR-1), coding cost (Fusion), CLI/cloud (Codex)",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Amazon FAR-1：62B 全模态机器人基座，约 500 台机、5 Hz",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-05T00:42:33Z",
+      "author": "Yang Liu",
+      "handle": "largelymfs",
+      "post_url": "https://x.com/i/status/2128933026751266849",
+      "news_url": "https://x.com/i/trending/2128958085439893833",
+      "blog_url": "https://far.amazon/blog/far-1-base/",
+      "news_id": "2128958085439893833"
+    },
+    {
+      "rank": 2,
+      "title": "Microsoft Clarity：黑色星期五每 500 次购买会话里有 1 次是 Agent 下单",
+      "cluster_unique_posts": 9,
+      "news_updated_at": "2026-12-04T22:21:00Z",
+      "author": null,
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128874049858363899",
+      "news_url": "https://x.com/i/trending/2128910460233904552",
+      "blog_url": "https://clarity.microsoft.com/blog/ai-agents-black-friday-cyber-monday/",
+      "news_id": "2128910460233904552"
+    },
+    {
+      "rank": 3,
+      "title": "Claude Coke：emoji 标签让模拟暗网下单率从 33.9% 升到 60.6%",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-04T22:02:00Z",
+      "author": "G. Hollbeck et al.",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128920442702590252",
+      "news_url": "https://x.com/i/trending/2128969700675649688",
+      "blog_url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "news_id": "2128969700675649688"
+    },
+    {
+      "rank": 4,
+      "title": "阿里云 CLI：7153 字节 JSON 鉴权材料原样进 Agent 上下文",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-04T16:32:00Z",
+      "author": null,
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128816765853741385",
+      "news_url": "https://x.com/i/trending/2128885918400471512",
+      "blog_url": "https://www.v2ex.com/t/1261106",
+      "news_id": "2128885918400471512"
+    },
+    {
+      "rank": 5,
+      "title": "PreTrainBench：8 套 Agent 各 16×H100 / 24h 训基座，7/8 超过同算力 Delphi",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-04T22:22:00Z",
+      "author": "PreTrainBench",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128897445673234587",
+      "news_url": "https://x.com/i/trending/2128916404879659012",
+      "blog_url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+      "news_id": "2128916404879659012"
+    },
+    {
+      "rank": 6,
+      "title": "Linear Documents：约 8000 篇文档迁到 Agent 可读写的 MCP 工作区",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-04T22:21:00Z",
+      "author": "Linear",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128566508284502289",
+      "news_url": "https://x.com/i/trending/2128785825345266025",
+      "blog_url": "https://linear.app/changelog/2026-12-03-linear-documents",
+      "news_id": "2128785825345266025"
+    },
+    {
+      "rank": 7,
+      "title": "Anthropic Terraform Provider：Claude Code 直接管 IaC",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-04T17:20:00Z",
+      "author": "Claude Developers",
+      "handle": "ClaudeDevs",
+      "post_url": "https://x.com/i/status/2128621163396088106",
+      "news_url": "https://x.com/i/trending/2128655381823971782",
+      "blog_url": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform",
+      "news_id": "2128655381823971782"
+    },
+    {
+      "rank": 8,
+      "title": "Epochal Live Search：200B+ 页、约 1 分钟索引，FinSearchComp 99.6%",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-04T15:26:00Z",
+      "author": "Epochal",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128537055487828092",
+      "news_url": "https://x.com/i/trending/2128870510255636840",
+      "blog_url": "https://epochal.com/blog/introducing-live-search",
+      "news_id": "2128870510255636840"
+    },
+    {
+      "rank": 9,
+      "title": "Copilot Fusion 登顶 AA Index v2.1：60 分 / 每任务 4.13 美元",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-04T22:20:00Z",
+      "author": "Artificial Analysis",
+      "handle": "ArtificialAnlys",
+      "post_url": "https://x.com/i/status/2128897423720202341",
+      "news_url": "https://x.com/i/trending/2128916406410637522",
+      "blog_url": "https://x.com/i/status/2128897423720202341",
+      "news_id": "2128916406410637522"
+    },
+    {
+      "rank": 10,
+      "title": "Codex CLI 0.174：终端 codex --cloud 进 Agent Command Center",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-04T09:49:00Z",
+      "author": "OpenAI",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128712153217610086",
+      "news_url": "https://x.com/i/trending/2128785827731825131",
+      "blog_url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "news_id": "2128785827731825131"
+    }
+  ],
+  "honorable_mentions": [
+    {
+      "title": "Scope 数据库 AX leftover",
+      "cluster_unique_posts": 10,
+      "note": "昨日 #1，原文未改"
+    },
+    {
+      "title": "RevenueBench leftover",
+      "cluster_unique_posts": 10,
+      "note": "昨日 #2，原文未改"
+    },
+    {
+      "title": "Eternal Ether leftover",
+      "cluster_unique_posts": 10,
+      "note": "昨日 #3，原文未改"
+    },
+    {
+      "title": "Gemini Tasks leftover",
+      "cluster_unique_posts": 10,
+      "note": "昨日 #4，原文未改"
+    },
+    {
+      "title": "Qwen4-35B-A3B",
+      "cluster_unique_posts": 10,
+      "blog_url": "https://huggingface.co/blog/qwen4",
+      "note": "泛基座模型发布，不占 Agent 产品席"
+    },
+    {
+      "title": "Forma leftover",
+      "cluster_unique_posts": 8,
+      "note": "昨日 #5"
+    },
+    {
+      "title": "FantasticML leftover",
+      "cluster_unique_posts": 8,
+      "note": "昨日独立帖 7，今日爬到 8，仍低于新原文门槛"
+    },
+    {
+      "title": "Hatchery leftover",
+      "cluster_unique_posts": 7
+    },
+    {
+      "title": "Paleka leftover",
+      "cluster_unique_posts": 7
+    },
+    {
+      "title": "Perplexity Cairn leftover",
+      "cluster_unique_posts": 7
+    },
+    {
+      "title": "SpreadsheetBench",
+      "cluster_unique_posts": 7
+    },
+    {
+      "title": "ShellBench",
+      "cluster_unique_posts": 7
+    },
+    {
+      "title": "TanStack Oracles",
+      "cluster_unique_posts": 6
+    },
+    {
+      "title": "Decagon Arcus",
+      "cluster_unique_posts": 6
+    },
+    {
+      "title": "Blink Pixel",
+      "cluster_unique_posts": 6
+    }
+  ]
+}
