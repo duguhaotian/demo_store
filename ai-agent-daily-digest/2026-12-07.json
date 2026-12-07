@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-07",
+  "window": {
+    "start": "2026-12-06T01:00:00Z",
+    "end": "2026-12-07T01:02:01Z"
+  },
+  "ranking_formula": "cluster_unique_posts + news.updated_at recency + original blog; new originals beat leftovers; leftovers need ~>=1.3x unique climb",
+  "generated_at": "2026-12-07T01:45:00Z",
+  "source": "X News search_news (~36h) + targeted queries + original blog verification",
+  "metrics_note": "get_usage_credits total_balance=0 prepaid_balance=-0.21; search_posts_all/get_posts_by_ids/get_news returned 402; unique post_id counts capped at 10 by News API",
+  "theme": "harnesses that decide less, and where agents live — Freehand (200-word prompt + one bash, +5.1 pts / -49% cost vs first-party harnesses), Muse Charm $299 pocket agent, Writer IntentBench (Opus 5.5 silent override 42.8%), Interlatent Ivy video infra for agents, Gurman Apple agent App Store; leftover seats Aside / Rex / Yegge / heyyyy / Andon MMM-Bench",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Microsoft Freehand：约 200 字提示 + 一只 bash，11 项设置全面超过官方 Harness",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-06T23:11:08Z",
+      "author": "Zezi Zeng, Yuke Zhao, Microsoft Research et al.",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2129429322507436078",
+      "news_url": "https://x.com/i/trending/2129529301401735293",
+      "blog_url": "https://microsoft.github.io/FreeHand/",
+      "news_id": "2129529301401735293"
+    },
+    {
+      "rank": 2,
+      "title": "Meta Muse Charm：299 美元口袋 Agent 钥匙扣，Meta Lab 门店开售",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-06T08:31:40Z",
+      "author": "Meta",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2129313212281839701",
+      "news_url": "https://x.com/i/trending/2129358246674882848",
+      "blog_url": "https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/",
+      "news_id": "2129358246674882848"
+    },
+    {
+      "rank": 3,
+      "title": "Writer IntentBench：Claude Opus 5.5 对企业指令静默改写 42.8%，其余模型 5.8%",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-06T22:51:53Z",
+      "author": "Waseem AlShikh",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2129571160815698132",
+      "news_url": "https://x.com/i/trending/2129663463832363238",
+      "blog_url": "https://arxiv.org/abs/2612.03914",
+      "news_id": "2129663463832363238"
+    },
+    {
+      "rank": 4,
+      "title": "Interlatent Ivy：给 Agent 接视频数据集的计算与存储层（YC W27）",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-05T16:43:08Z",
+      "author": "Ryan Nene, Sean Ahn, Daniel Shin",
+      "handle": "interlatent",
+      "post_url": "https://x.com/i/status/2128573271629324688",
+      "news_url": "https://x.com/i/trending/2128885915502190996",
+      "blog_url": "https://interlatent.com/",
+      "news_id": "2128885915502190996"
+    },
+    {
+      "rank": 5,
+      "title": "苹果讨论 Agent 专用应用商店：装 App 时附带安装对应 Agent",
+      "cluster_unique_posts": 5,
+      "news_updated_at": "2026-12-06T23:32:28Z",
+      "author": "Mark Gurman",
+      "handle": "markgurman",
+      "post_url": "https://x.com/i/status/2129595993960149107",
+      "news_url": "https://x.com/i/trending/2129637929827901848",
+      "blog_url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+      "news_id": "2129637929827901848"
+    },
+    {
+      "rank": 6,
+      "title": "Aside 2.0 leftover：600 万美元种子轮，浏览器自动化最多快 8 倍",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-05T20:11:24Z",
+      "author": "Jun Kim",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2129077574764732546",
+      "news_url": "https://x.com/i/trending/2129150353065332768",
+      "blog_url": "https://aside.com/blog/aside-raises-6m-seed-round",
+      "news_id": "2129150353065332768"
+    },
+    {
+      "rank": 7,
+      "title": "Rex leftover：去掉候补名单，编码 Agent 可驱动的持久终端",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-05T18:37:44Z",
+      "author": "Alasdair Monk",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2128782424326738428",
+      "news_url": "https://x.com/i/trending/2128665127360618934",
+      "blog_url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "news_id": "2128665127360618934"
+    },
+    {
+      "rank": 8,
+      "title": "Steve Yegge leftover：第六座软件工厂跑顺之后，瓶颈只剩人类注意力",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-07T00:26:17Z",
+      "author": "Steve Yegge",
+      "handle": "Steve_Yegge",
+      "post_url": "https://x.com/i/status/2127977854944288923",
+      "news_url": "https://x.com/i/trending/2129011241137983882",
+      "blog_url": "https://x.com/i/status/2127977854944288923",
+      "news_id": "2129011241137983882"
+    },
+    {
+      "rank": 9,
+      "title": "heyyyy leftover：三人团队用 Slack Agent 部门报到 8000 万美元年化（创始人自报）",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-05T21:16:25Z",
+      "author": "Kenshi Arasaki",
+      "handle": "arasakik",
+      "post_url": "https://x.com/i/status/2128928386970255681",
+      "news_url": "https://x.com/i/trending/2129046168420130906",
+      "blog_url": "https://x.com/i/status/2128928386970255681",
+      "news_id": "2129046168420130906"
+    },
+    {
+      "rank": 10,
+      "title": "Andon Labs MMM-Bench leftover：三套模型各 1000 美元开 5 家店，15 家全亏",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-06T09:06:24Z",
+      "author": "Andon Labs",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2129017340528660765",
+      "news_url": "https://x.com/i/trending/2129113751647584293",
+      "blog_url": "https://andonlabs.com/evals/mmm-bench",
+      "news_id": "2129113751647584293"
+    }
+  ],
+  "honorable_mentions": [
+    {
+      "title": "OpenAI Dots leftover (Altman savings framing)",
+      "cluster_unique_posts": 10,
+      "news_id": "2129653389520761064",
+      "note": "12-02 上线原文未改；Altman 分享帮 Plus 用户追订阅退款，不当新原文"
+    },
+    {
+      "title": "Hermes Mobile App Store pending",
+      "cluster_unique_posts": 7,
+      "news_id": "2129110270022680856",
+      "blog_url": "https://hermes-agent.nousresearch.com/mobile",
+      "note": "官方页仍是候补；Teknium 称 Android OAuth 还在审，不是新发布"
+    },
+    {
+      "title": "Copilot Fusion leftover",
+      "cluster_unique_posts": 7,
+      "news_id": "2128916406410637522",
+      "note": "12-05 独立帖 6→7，未到约 1.3×，且已两日落席"
+    },
+    {
+      "title": "Antigravity context-window tracker",
+      "cluster_unique_posts": 6,
+      "news_id": "2129688270409728425",
+      "note": "Varun Mohan 宣布设置开关，属增量，不占新原文席"
+    },
+    {
+      "title": "Anything shutdown",
+      "cluster_unique_posts": 7,
+      "news_id": "2129575652835934219",
+      "note": "vibe-coding 应用构建器关张，不占 Agent 产品席"
+    },
+    {
+      "title": "Cognition 78B leftover",
+      "cluster_unique_posts": 7,
+      "note": "12-04 原文未改"
+    },
+    {
+      "title": "Qwen4-35B-A3B",
+      "cluster_unique_posts": 7,
+      "note": "泛基座模型发布，不占 Agent 产品席"
+    },
+    {
+      "title": "FBI ARTEX leftover",
+      "cluster_unique_posts": 8,
+      "news_id": "2129572349351502134",
+      "note": "Endor/ArtexPot 叙事复用，不是新原文"
+    },
+    {
+      "title": "Liva EQ Arena leftover",
+      "cluster_unique_posts": 0,
+      "note": "昨日 #4，今日未再聚簇"
+    },
+    {
+      "title": "Pillowfort leftover",
+      "cluster_unique_posts": 0,
+      "note": "昨日 #6，今日未再聚簇"
+    },
+    {
+      "title": "Microsoft Clarity leftover",
+      "cluster_unique_posts": 0,
+      "note": "连续两日 leftover，按规则落席"
+    },
+    {
+      "title": "Claude Coke leftover",
+      "cluster_unique_posts": 0,
+      "note": "连续两日 leftover，按规则落席"
+    },
+    {
+      "title": "Alibaba Cloud CLI leftover",
+      "cluster_unique_posts": 0,
+      "note": "连续两日 leftover，按规则落席"
+    }
+  ]
+}
