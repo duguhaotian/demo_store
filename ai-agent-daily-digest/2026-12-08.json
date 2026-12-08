@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-08",
+  "window": {
+    "start": "2026-12-07T01:00:00Z",
+    "end": "2026-12-08T01:03:31Z"
+  },
+  "ranking_formula": "cluster_unique_posts + news.updated_at recency + original blog; new originals beat leftovers; leftovers need ~>=1.3x unique climb",
+  "generated_at": "2026-12-08T01:03:31Z",
+  "source": "X News search_news (~36h) + targeted queries + original blog verification",
+  "metrics_note": "get_usage_credits total_balance=0 prepaid_balance=-0.21; search_posts_all/get_posts_by_ids/get_news returned 402; unique post_id counts capped at 10 by News API",
+  "theme": "agents that work as teams — Grok Build Cloud Agents default to multiplayer steering from Slack/Teams/Jira/Linear/GitHub; Codex Capture records PR walkthroughs; NVIDIA/OpenAI/Microsoft/Notion Interoperable Context Group; Cofounder 3 autonomous companies (Naive MCP in the same cluster); DeepMind 100-agent Ostrom self-governance; Muse EU launch; Cognition Devin Red Teaming; Viktor Jobs outcome-level AI employee; Stanford Live Imitation; Zavo AppliedResearch-bench newly clustered",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Grok Build Cloud Agents 默认多人协作：在 Slack / Teams / Jira / Linear / GitHub 里共同驾驶同一只 Agent",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-07T23:14:22Z",
+      "author": "Grok Build",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2130018821020987417",
+      "news_url": "https://x.com/i/trending/2130031388162224246",
+      "blog_url": "https://docs.grok.com/build/agents-window/cloud-agent",
+      "news_id": "2130031388162224246"
+    },
+    {
+      "rank": 2,
+      "title": "OpenAI Capture：Codex 插件把应用操作录成 PR 演示视频",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-07T22:50:53Z",
+      "author": "OpenAI Developers",
+      "handle": "OpenAIDevs",
+      "post_url": "https://x.com/i/status/2130036423755780118",
+      "news_url": "https://x.com/i/trending/2130069343174304017",
+      "blog_url": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex",
+      "news_id": "2130069343174304017"
+    },
+    {
+      "rank": 3,
+      "title": "NVIDIA / OpenAI / 微软 / Notion 成立 Interoperable Context Group：知识库、Skills、插件可跨 Agent 带走",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-07T23:56:42Z",
+      "author": "Interoperable Context Group",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2129992661776175355",
+      "news_url": "https://x.com/i/trending/2129997583426679013",
+      "blog_url": "https://interoperable-context.org/letter",
+      "news_id": "2129997583426679013"
+    },
+    {
+      "rank": 4,
+      "title": "Stanford Live Imitation：从随机权重起，约 20 分钟教会机器人一项操作",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-07T23:35:20Z",
+      "author": "Aneesh Muppidi, Lars Ankile, John Hua Yao, Ajay Sridhar, Ji Woong Kim, Chelsea Finn",
+      "handle": "aneeshers",
+      "post_url": "https://x.com/i/status/2130012198521167876",
+      "news_url": "https://x.com/i/trending/2130080039907856416",
+      "blog_url": "https://aneeshers.github.io/live-imitation/",
+      "news_id": "2130080039907856416"
+    },
+    {
+      "rank": 5,
+      "title": "Cofounder 3：完全自治公司；7 家试运行两周，28% 产生收入（同簇 Naive 接入 ChatGPT / Claude）",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-07T23:33:54Z",
+      "author": "Andrew Pignanelli",
+      "handle": "ndrewpignanelli",
+      "post_url": "https://x.com/i/status/2129976763845333222",
+      "news_url": "https://x.com/i/trending/2130080040679604492",
+      "blog_url": "https://cofounder.co/",
+      "news_id": "2130080040679604492"
+    },
+    {
+      "rank": 6,
+      "title": "DeepMind《AI Agents Can Self-Govern》：100 只证明 Agent 用 Ostrom 工具撤回假证明、驱逐作弊者",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-07T23:33:02Z",
+      "author": "Davide Paglieri, Dmitry Nikulin, Michael Dennis et al., Google DeepMind",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2130013955565461653",
+      "news_url": "https://x.com/i/trending/2130080042277552588",
+      "blog_url": "https://arxiv.org/abs/2612.07908",
+      "news_id": "2130080042277552588"
+    },
+    {
+      "rank": 7,
+      "title": "Meta Muse 登陆欧盟：18 岁以上免费可用，WhatsApp / iOS / Android / muse.ai",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-07T22:55:27Z",
+      "author": "Meta",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2129940740986098044",
+      "news_url": "https://x.com/i/trending/2130025854067769804",
+      "blog_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "news_id": "2130025854067769804"
+    },
+    {
+      "rank": 8,
+      "title": "Cognition Devin Red Teaming：Agent 集群打活系统、出视频证据、再开修复 PR",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-07T22:52:24Z",
+      "author": "Cognition",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2129981625538576856",
+      "news_url": "https://x.com/i/trending/2130069340389355997",
+      "blog_url": "https://devin.ai/blog/red-teaming",
+      "news_id": "2130069340389355997"
+    },
+    {
+      "rank": 9,
+      "title": "Viktor 10 亿美元估值 B 轮 1 亿美元，并上线 Viktor Jobs：把结果而不是任务交给 AI 员工",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-07T22:08:06Z",
+      "author": "Fryd Wiatrowski",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2129961438345146695",
+      "news_url": "https://x.com/i/trending/2129970550714098046",
+      "blog_url": "https://viktor.com/blog/viktor-series-b",
+      "news_id": "2129970550714098046"
+    },
+    {
+      "rank": 10,
+      "title": "Zavo AppliedResearch-bench：34 项开放研究工程，Astra pass@3 38.9% / 每任务 163 美元",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-07T19:38:25Z",
+      "author": "Ilkan Gezer, Can Zehebi",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2129985645841891816",
+      "news_url": "https://x.com/i/trending/2130020246803345680",
+      "blog_url": "https://zavo.ai/appliedresearch-bench",
+      "news_id": "2130020246803345680"
+    }
+  ],
+  "honorable_mentions": [
+    {
+      "title": "Writer IntentBench leftover",
+      "cluster_unique_posts": 8,
+      "news_id": "2129663463832363238",
+      "blog_url": "https://arxiv.org/abs/2612.03914",
+      "note": "昨日 #3，独立帖 6→8（约 1.33×），但今日 10 条新原文占满席位"
+    },
+    {
+      "title": "Microsoft Freehand leftover",
+      "cluster_unique_posts": 10,
+      "news_id": "2129529301401735293",
+      "blog_url": "https://microsoft.github.io/FreeHand/",
+      "note": "昨日 #1，独立帖 10→10，无约 1.3× 爬升；新原文占满席"
+    },
+    {
+      "title": "Meta Muse Charm leftover",
+      "cluster_unique_posts": 8,
+      "news_id": "2129358246674882848",
+      "blog_url": "https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/",
+      "note": "12-03 Charm 原文未改；今日簇把欧盟上线与钥匙扣混在一起，EU 上线已作为 #7 新原文"
+    },
+    {
+      "title": "Apple agent App Store leftover",
+      "cluster_unique_posts": 6,
+      "news_id": "2129637929827901848",
+      "note": "昨日 #5，独立帖 5→6，未到约 1.3×"
+    },
+    {
+      "title": "AGENTS.md / HANDOFF.md community workflow",
+      "cluster_unique_posts": 10,
+      "news_id": "2130058654695170439",
+      "note": "独立帖打满 10，但是社区交接文件讨论，无新原文博客；官方对应是 #3 Interoperable Context"
+    },
+    {
+      "title": "Embo Cortex imagination world",
+      "cluster_unique_posts": 7,
+      "news_id": "2130020240818057608",
+      "blog_url": "https://embo.com/dream",
+      "note": "12-07 新博文讲 35B 人形世界模型；11-30 Introducing Cortex 产品原文未改，且新原文已占满席"
+    },
+    {
+      "title": "Mark Cuban agent anxiety",
+      "cluster_unique_posts": 8,
+      "news_id": "2129757206404792447",
+      "note": "库班帖造词，无原文博客"
+    },
+    {
+      "title": "JPMorgan Chase agent card talks",
+      "cluster_unique_posts": 7,
+      "news_id": "2130020244244886009",
+      "blog_url": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents",
+      "note": "The Information 12-07 报道谈判，不是产品发布原文"
+    },
+    {
+      "title": "Grok Bot praise vs Hermes",
+      "cluster_unique_posts": 8,
+      "news_id": "2129898346085232699",
+      "note": "马斯克称赞 Grok Bot 的比较帖，产品原文是 #1 Grok Build 多人协作"
+    },
+    {
+      "title": "Steve Yegge software factory leftover",
+      "cluster_unique_posts": 10,
+      "news_id": "2129011241137983882",
+      "note": "连续两日 leftover，独立帖仍 10，按两日落席规则丢掉"
+    }
+  ]
+}
