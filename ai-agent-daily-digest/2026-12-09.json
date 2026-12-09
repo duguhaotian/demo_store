@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-09",
+  "window": {
+    "start": "2026-12-08T01:00:00Z",
+    "end": "2026-12-09T01:04:28Z"
+  },
+  "ranking_formula": "cluster_unique_posts + news.updated_at recency + original blog; new originals beat leftovers; leftovers need ~>=1.3x unique climb",
+  "generated_at": "2026-12-09T01:04:28Z",
+  "source": "X News search_news (~36h) + targeted queries + original blog verification",
+  "metrics_note": "get_usage_credits total_balance=0 prepaid_balance=-0.21; search_posts_all/get_posts_by_ids skipped (credits depleted historically 402); unique post_id counts capped at 10 by News API",
+  "theme": "hire the agent as a coworker: Agnost self-maintaining evals from production traces; LangChain persistent-agent white paper; Hermes 1.0 Olympus as an agent you leave running; SalesBench 56% ceiling on sales work; Formal $35M network-layer least privilege; NeoCognition symbolic world models; Anthropic WAG agent identity; OpenRouter agents 79% of tokens; Stripe Vault for Agents; Concept Operator $18M seed",
+  "honorable_mentions": [
+    {
+      "title": "Anthropic unhobbling agent harnesses",
+      "cluster_unique_posts": 6,
+      "news_id": "2130403501700518338",
+      "blog_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "note": "Lance Martin Dec 8 原文，独立帖 6，席位被 unique≥7 新原文占满"
+    },
+    {
+      "title": "Intuit QuickBooks in Claude",
+      "cluster_unique_posts": 6,
+      "news_id": "2130299245374963834",
+      "blog_url": "https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/",
+      "note": "12-08 全美 Claude 用户可连总账，改账须批准；独立帖 6"
+    },
+    {
+      "title": "White Circle $60M Series A",
+      "cluster_unique_posts": 6,
+      "news_id": "2130375587386569214",
+      "blog_url": "https://www.businesswire.com/news/home/20261208520276/en/White-Circle-Raises-%2460-Million-to-Build-Real-Time-Supervision-for-AI-Agents",
+      "note": "实时监督 Agent 动作，估值 5 亿美元；独立帖 6"
+    },
+    {
+      "title": "Perplexity defends at machine speed",
+      "cluster_unique_posts": 6,
+      "news_id": "2130131110222844179",
+      "blog_url": "https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed",
+      "note": "12-07 CISO 博客，昨日窗口漏收；独立帖 6"
+    },
+    {
+      "title": "Mercor CoworkerBench",
+      "cluster_unique_posts": 5,
+      "news_id": "2130457739897786757",
+      "blog_url": "https://www.mercor.com/blog/coworkerbench/",
+      "note": "100 项组织性工作日，Astra pass^3 50%；独立帖 5"
+    },
+    {
+      "title": "Interoperable Context Group leftover",
+      "cluster_unique_posts": 10,
+      "news_id": "2129997583426679013",
+      "blog_url": "https://interoperable-context.org/letter",
+      "note": "昨日 #3，独立帖 7→10（约 1.43×）但公开信未改，新原文占满席位"
+    },
+    {
+      "title": "Grok Build multiplayer leftover",
+      "cluster_unique_posts": 6,
+      "news_id": "2129898346085232699",
+      "blog_url": "https://docs.grok.com/build/agents-window/cloud-agent",
+      "note": "昨日 #1，独立帖 10→6，下滑"
+    },
+    {
+      "title": "Microsoft Freehand leftover",
+      "cluster_unique_posts": 10,
+      "news_id": "2130271770787586334",
+      "blog_url": "https://microsoft.github.io/FreeHand/",
+      "note": "12-07 原文，连续两日 leftover，新簇独立帖仍 10，无新原文"
+    }
+  ],
+  "skipped": [
+    "OpenAI Real Estate Agent ChatGPT plugin unique 7 — plugin for human realtors, not an AI-agent original",
+    "GitHub Copilot Fusion Max unique 8 — same 60 / $4.13 / TB 71.2% as 12-05 Fusion leftover",
+    "OpenAI Dots leftover unique 7 — 12-02 original unchanged",
+    "MyClaw unique 10 — no original blog",
+    "TermiX unique 5 — mint/marketplace shill",
+    "Qwen4 / Muse Ember 1.1 / Ergo — generic model launches",
+    "Apple agent App Store leftover unique 6",
+    "Cofounder 3 / DeepMind self-govern / Devin Red Teaming / Viktor Jobs / Zavo leftover unique 7 no 1.3× climb",
+    "Muse EU leftover mixed into MAU unique 10 cluster, Charm original unchanged"
+  ],
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Agnost AI：用生产轨迹自维护 Agent eval，失败会话变成黄金集和修 PR",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-09T00:35:59.000Z",
+      "author": "Agnost AI (YC S26)",
+      "handle": "agnostai",
+      "post_url": "https://x.com/i/status/2130384166458146837",
+      "news_url": "https://x.com/i/trending/2130457741458014395",
+      "blog_url": "https://agnost.ai/evals/",
+      "news_id": "2130457741458014395"
+    },
+    {
+      "rank": 2,
+      "title": "LangChain：Persistent Agents 白皮书——目标跨运行、始终在线、从轨迹学习、多人多端",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-08T23:29:58.000Z",
+      "author": "Sydney Runkle / Victor Moreira / LangChain",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2130360468778999901",
+      "news_url": "https://x.com/i/trending/2130441862804848838",
+      "blog_url": "https://www.langchain.com/blog/building-persistent-agents",
+      "news_id": "2130441862804848838"
+    },
+    {
+      "rank": 3,
+      "title": "Hermes Agent 1.0.0 Olympus：做成开机就在、可以丢下不管的本机 Agent",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-08T22:52:31.000Z",
+      "author": "Nous Research / teknium1",
+      "handle": "teknium1",
+      "post_url": "https://x.com/i/status/2130395444509323555",
+      "news_url": "https://x.com/i/trending/2130109535247360470",
+      "blog_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "news_id": "2130109535247360470"
+    },
+    {
+      "rank": 4,
+      "title": "Actively AI SalesBench：275 项真实销售工作，28 个模型最高 56%，新版本经常退步",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-08T21:42:23.000Z",
+      "author": "Actively AI",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2130370780836090110",
+      "news_url": "https://x.com/i/trending/2130414482837127324",
+      "blog_url": "https://research.actively.ai/salesbench",
+      "news_id": "2130414482837127324"
+    },
+    {
+      "rank": 5,
+      "title": "Formal：a16z 领投 3500 万美元 A 轮，在网络层限制 Agent 能碰的数据和动作",
+      "cluster_unique_posts": 9,
+      "news_updated_at": "2026-12-08T19:06:21.000Z",
+      "author": "Mokhtar Bacha / Formal",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2130346580159123946",
+      "news_url": "https://x.com/i/trending/2130375589504647571",
+      "blog_url": "https://www.formal.ai/blog/least-privilege-for-a-world-of-agents/",
+      "news_id": "2130375589504647571"
+    },
+    {
+      "rank": 6,
+      "title": "NeoCognition 符号世界模型：在岗自学，小模型应付账款 86% / 每任务 0.14 美元",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-08T20:59:37.000Z",
+      "author": "Yu Su / NeoCognition",
+      "handle": "ysu_nlp",
+      "post_url": "https://x.com/i/status/2130335021571702790",
+      "news_url": "https://x.com/i/trending/2130347088835981599",
+      "blog_url": "https://neocognition.io/blog/continual-learning-is-world-modeling",
+      "news_id": "2130347088835981599"
+    },
+    {
+      "rank": 7,
+      "title": "Anthropic Workload Authorization Grant：每只 Agent 自己的短寿命身份，不再共用 API 密钥",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-08T23:29:18.000Z",
+      "author": "Anthropic",
+      "handle": "AnthropicAI",
+      "post_url": "https://x.com/i/status/2130359349377986909",
+      "news_url": "https://x.com/i/trending/2130392328829600181",
+      "blog_url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "news_id": "2130392328829600181"
+    },
+    {
+      "rank": 8,
+      "title": "OpenRouter《State of AI 2026》：Agent 密钥已占 79% token，2 月 6 日超过人类",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-08T22:47:59.000Z",
+      "author": "OpenRouter",
+      "handle": "OpenRouterAI",
+      "post_url": "https://x.com/i/status/2130331829920207278",
+      "news_url": "https://x.com/i/trending/2130431039965422032",
+      "blog_url": "https://openrouter.ai/state-of-ai/2026",
+      "news_id": "2130431039965422032"
+    },
+    {
+      "rank": 9,
+      "title": "Stripe Vault for Agents：用已存卡和网络 Agentic Token 给 Agent 结账，不碰明文卡号",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-08T22:02:51.000Z",
+      "author": "Dan Hill / Jeff Weinstein / Stripe",
+      "handle": "danhilltech",
+      "post_url": "https://x.com/i/status/2130323687224307800",
+      "news_url": "https://x.com/i/trending/2130370020970729649",
+      "blog_url": "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+      "news_id": "2130370020970729649"
+    },
+    {
+      "rank": 10,
+      "title": "Concept Operator：a16z 领投 1800 万美元，按岗位而不是任务雇佣 AI 同事",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-08T23:51:20.000Z",
+      "author": "TK Kong / Phil Chen / Concept",
+      "handle": "tkkong",
+      "post_url": "https://x.com/i/status/2130346676603019713",
+      "news_url": "https://x.com/i/trending/2130447142699597967",
+      "blog_url": "https://concept.dev/blog/introducing-operator",
+      "news_id": "2130447142699597967"
+    }
+  ]
+}
