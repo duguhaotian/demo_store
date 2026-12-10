@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-10",
+  "window": {
+    "start": "2026-12-09T01:00:00Z",
+    "end": "2026-12-10T01:03:44Z"
+  },
+  "ranking_formula": "cluster_unique_posts + news.updated_at recency + original blog; new originals beat leftovers; leftovers need ~>=1.3x unique climb",
+  "generated_at": "2026-12-10T01:45:00Z",
+  "source": "X News search_news (~48h) + targeted queries + original blog verification",
+  "metrics_note": "get_usage_credits total_balance=0 prepaid_balance=-0.21; search_posts_all/get_posts_by_ids skipped (credits depleted historically 402); unique post_id counts capped at 10 by News API",
+  "theme": "agents get lanes, inboxes, harnesses and institutions: Foil three lanes for human/agent/bot; Google Ultra in third-party coding agents; Dots get @dotmail.com; Capitec Pulse case study; OpenAI×Mazda Astra design teams; MiniMax Code harness efficiency report; Apollo scheming assessments; Anthropic multi-agent political economy; Minds $5M portable agents; SuperNori family agent",
+  "honorable_mentions": [
+    {
+      "title": "Google Gemini agent + minis in Workspace",
+      "cluster_unique_posts": 6,
+      "news_id": "2130680949344022776",
+      "blog_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "note": "12-09 官方全球铺开 Workspace Agent 与 minis，独立帖 6，席位被 unique≥7 新原文占满"
+    },
+    {
+      "title": "AgentPhone $4.5M seed",
+      "cluster_unique_posts": 6,
+      "news_id": "2130736126985994374",
+      "blog_url": "https://agentphone.ai/blog/seed-round",
+      "note": "给 Agent 自己的电话号码，YC + Robinhood Ventures；独立帖 6"
+    },
+    {
+      "title": "Stripe Vault for Agents leftover",
+      "cluster_unique_posts": 10,
+      "news_id": "2130370020970729649",
+      "blog_url": "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+      "note": "昨日 #9，独立帖 7→10（约 1.43×）但文档未改，新原文占满席位"
+    },
+    {
+      "title": "Mercor CoworkerBench leftover",
+      "cluster_unique_posts": 7,
+      "news_id": "2130478080301093251",
+      "blog_url": "https://www.mercor.com/blog/coworkerbench/",
+      "note": "昨日荣誉榜独立帖 5→7（约 1.4×），新簇 2130452406127181868 混入 Micro1 RealWorkDecision"
+    },
+    {
+      "title": "Hermes Agent 1.0.0 Olympus leftover",
+      "cluster_unique_posts": 10,
+      "news_id": "2130109535247360470",
+      "blog_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+      "note": "昨日 #3，独立帖仍 10，无新原文"
+    },
+    {
+      "title": "Agnost self-maintaining evals leftover",
+      "cluster_unique_posts": 10,
+      "news_id": "2130457741458014395",
+      "blog_url": "https://agnost.ai/evals/",
+      "note": "昨日 #1，簇更新停在窗口前 00:35，独立帖仍 10"
+    }
+  ],
+  "skipped": [
+    "MyClaw unique 10 — Jason Chen 联系人数据图，无原文博客",
+    "TermiX unique 5 — mint/marketplace shill",
+    "OpenAI Real Estate Agent ChatGPT plugin leftover unique 7 — 给人用的房产经纪插件",
+    "GitHub Copilot Fusion Max leftover unique 8 — 与 12-05 Fusion 同一组 60 / $4.13 / TB 71.2%",
+    "Microsoft Freehand 2-day leftover unique 10 — 12-07 原文，连续两日 leftover",
+    "Anthropic unhobbling leftover unique 6→7 — 昨日荣誉榜原文未改，未达 1.3×",
+    "OpenRouter 79% leftover new cluster 2130817093339615419 unique 8 — 年报原文未改",
+    "LangChain persistent agents leftover unique 10→8",
+    "Formal leftover unique 9 / NeoCognition leftover unique 8 / WAG leftover unique 7 / Concept leftover unique 6",
+    "Muse Facebook/Messenger unique 6 — Charm/EU leftover 扩面，无新产品原文",
+    "Qwen4 / Muse Ember 1.1 / Ergo — 泛模型发布",
+    "IBM+AWS 联合小组 unique 7 — 合作新闻，不是 Agent 产品原文"
+  ],
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Foil：Nikita Bier 新公司给人类、合法 Agent 和恶意机器人分三条车道",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-09T14:10:27.000Z",
+      "author": "Nikita Bier / Alain Meier / Foil",
+      "handle": "nikitabier",
+      "post_url": "https://x.com/i/status/2130385992041599239",
+      "news_url": "https://x.com/i/trending/2130468213817532481",
+      "blog_url": "https://usefoil.com/products/agent-browser",
+      "news_id": "2130468213817532481"
+    },
+    {
+      "rank": 2,
+      "title": "Google AI Ultra 30 天试点：把 Gemini 4 配额接到 Amp / Hermes / OpenCode 等第三方编码 Agent",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-09T22:34:59.000Z",
+      "author": "Google",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2130755964517138543",
+      "news_url": "https://x.com/i/trending/2130785433642741762",
+      "blog_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "news_id": "2130785433642741762"
+    },
+    {
+      "rank": 3,
+      "title": "OpenAI Dots 拿到 @dotmail.com：不用接你的收件箱，也能被转发任务和抄送进线程",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-09T23:43:35.000Z",
+      "author": "OpenAI",
+      "handle": "OpenAI",
+      "post_url": "https://x.com/i/status/2130424188087533570",
+      "news_url": "https://x.com/i/trending/2130431036890972445",
+      "blog_url": "https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email",
+      "news_id": "2130431036890972445"
+    },
+    {
+      "rank": 4,
+      "title": "Capitec × Claude：Pulse 在接通前猜出客户要什么，通话时长约少 30%",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-09T10:06:36.000Z",
+      "author": "Anthropic / Capitec",
+      "handle": "AnthropicAI",
+      "post_url": "https://x.com/i/status/2130516842565275900",
+      "news_url": "https://x.com/i/trending/2130602203513586068",
+      "blog_url": "https://claude.com/customers/capitec",
+      "news_id": "2130602203513586068"
+    },
+    {
+      "rank": 5,
+      "title": "OpenAI × 马自达：Astra Agent 团队在仿真里把 CX-5 阻力砍 9.3%、吸能近翻倍",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-09T23:22:02.000Z",
+      "author": "OpenAI / Mazda",
+      "handle": "OpenAI",
+      "post_url": "https://x.com/i/status/2130698932653363576",
+      "news_url": "https://x.com/i/trending/2130713055382167717",
+      "blog_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "news_id": "2130713055382167717"
+    },
+    {
+      "rank": 6,
+      "title": "MiniMax Code 技术报告：同一 M4 上比 Claude Code 少 57% token，分数只差 0.59 分",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-09T11:22:02.000Z",
+      "author": "MiniMax",
+      "handle": "MiniMax_AI",
+      "post_url": "https://x.com/i/status/2130561610251149464",
+      "news_url": "https://x.com/i/trending/2130620173791154655",
+      "blog_url": "https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report.pdf",
+      "news_id": "2130620173791154655"
+    },
+    {
+      "rank": 7,
+      "title": "Apollo Research 重组围绕 Scheming Assessments：把评测嵌进前沿实验室内部",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-09T22:13:03.000Z",
+      "author": "Apollo Research",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2130709061075447882",
+      "news_url": "https://x.com/i/trending/2130780085091491907",
+      "blog_url": "https://www.apolloresearch.ai/blog/scheming-assessments",
+      "news_id": "2130780085091491907"
+    },
+    {
+      "rank": 8,
+      "title": "Anthropic：多智能体也会公地悲剧、规则膨胀和信息瀑布，明文指令比激励管用",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-09T23:56:40.000Z",
+      "author": "Andrew Hall / Anthropic",
+      "handle": "AnthropicAI",
+      "post_url": "https://x.com/i/status/2130724703157273020",
+      "news_url": "https://x.com/i/trending/2130795874033004837",
+      "blog_url": "https://www.anthropic.com/research/multi-agent-governance",
+      "news_id": "2130795874033004837"
+    },
+    {
+      "rank": 9,
+      "title": "Animoca Minds 融资 500 万美元：便携、用户自有的个人 Agent，走进 LINE / 微信",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-09T15:04:29.000Z",
+      "author": "Yat Siu / Animoca Minds",
+      "handle": "hellominds_",
+      "post_url": "https://x.com/i/status/2130664800384417933",
+      "news_url": "https://x.com/i/trending/2130676347223601606",
+      "blog_url": "https://www.animocabrands.com/announcement/minds-by-animoca-brands-raises-us-5-million-seed-round-to-build-portable-user-owned-ai-agents",
+      "news_id": "2130676347223601606"
+    },
+    {
+      "rank": 10,
+      "title": "Nori SuperNori：装在家庭中枢屏上的家庭 Agent，能打电话、下单、管日历",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-09T01:11:38.000Z",
+      "author": "Isaac Long / Nori",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2130336967804190784",
+      "news_url": "https://x.com/i/trending/2130468208889188551",
+      "blog_url": "https://supernori.heynori.com/",
+      "news_id": "2130468208889188551"
+    }
+  ]
+}
