@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-11",
+  "window": {
+    "start": "2026-12-10T01:00:00Z",
+    "end": "2026-12-11T01:00:02Z"
+  },
+  "ranking_formula": "cluster_unique_posts + news.updated_at recency + original blog; new originals beat leftovers; leftovers need ~>=1.3x unique climb",
+  "generated_at": "2026-12-11T01:45:00Z",
+  "source": "X News search_news (~36h) + targeted queries + original blog verification",
+  "metrics_note": "get_usage_credits total_balance=0 prepaid_balance=-0.21; search_posts_all/get_posts_by_ids skipped (credits depleted historically 402); unique post_id counts capped at 10 by News API",
+  "theme": "agents leave preview and get priced, documented, hosted and tested: Claude Duet GA in 150+ countries; Mintlify V2 Autopilot; Tempo Pyramid 60-day internal multiplayer ledger; Salesforce personal vs enterprise agent metering; Bland Oatmeal-1 caller simulator; Sculta 1.7MB 3D engine for agents; Anthropic async tools; Oolka Dhruva $45M; FLORA Ivy in creative apps; Datadog Dogbase",
+  "honorable_mentions": [
+    {
+      "title": "Microsoft MAI Code 2.1 on AA Coding Agent Index",
+      "cluster_unique_posts": 10,
+      "news_id": "2131072838903685499",
+      "blog_url": "https://artificialanalysis.ai/models/mai-code-2-1",
+      "note": "Mustafa X 帖称 53 分与 Astra 持平、促销约 $0.52/任务；无微软博客/模型卡/公开 API，不占席"
+    },
+    {
+      "title": "Ishaan Goyal TypeSafe For You feed for agent swarms",
+      "cluster_unique_posts": 8,
+      "news_id": "2130993475768234026",
+      "blog_url": "https://x.com/i/status/2130821580427243916",
+      "note": "自称通知少 91%；作者说可能稍后写博客，今日无独立原文"
+    },
+    {
+      "title": "Anthropic Explore gallery",
+      "cluster_unique_posts": 7,
+      "news_id": "2131083992967622690",
+      "blog_url": "https://claude.ai/explore",
+      "note": "12-09 图库，昨日混在 WAG leftover 簇；今日专用簇独立帖 7，席位被 unique≥8 占满"
+    },
+    {
+      "title": "Canva Cora",
+      "cluster_unique_posts": 7,
+      "news_id": "2130707372796707018",
+      "blog_url": null,
+      "note": "12-08 设计助手，裁员并放弃昂贵多智能体之后的重启"
+    },
+    {
+      "title": "Google Gemini agent + minis leftover",
+      "cluster_unique_posts": 7,
+      "news_id": "2130680949344022776",
+      "blog_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "note": "昨日荣誉榜独立帖 6→7，未达 1.3×"
+    }
+  ],
+  "skipped": [
+    "Pigeon intern 24h SaaS unique 10 — vibe-coding / 软件工厂 meme",
+    "Instinct unique 10 — 无新原文",
+    "MyClaw unique 10 — 无原文博客",
+    "TermiX — mint/marketplace shill",
+    "CrowdStrike Falcon Guardian unique 10 — 9 月原文，今日是 CFO 电话会 leftover",
+    "DeepMind 20 robotics repos unique 10 — 既有仓库合集，不是新原文",
+    "Microsoft neuralese unique 10 — 12-08 Brad Smith 文，连续两日未入榜的政策文",
+    "ARTEX leftover unique 8 — GitHub 下架后攻击 leftover",
+    "Qwen4 / Muse Ember 1.1 — 泛模型发布",
+    "Muse Middle East / Europe unique 6 — Charm/EU leftover 扩面",
+    "OpenAI realtor plugin leftover unique 7",
+    "Microsoft Freehand leftover",
+    "Hermes Agent 1.0.0 Olympus leftover unique 10",
+    "Foil leftover unique 10 — 昨日 #1，簇停在 12-09 14:10",
+    "Dots @dotmail.com leftover unique 10 — 帮助中心原文未改",
+    "MiniMax Code leftover unique 8 — 同一份 PDF",
+    "Mazda leftover unique 8→9 — 原文未改",
+    "Apollo leftover unique 8",
+    "Animoca Minds leftover unique 7",
+    "SuperNori / Capitec / Google Ultra — 未再单独成簇",
+    "Anthropic multi-agent governance leftover — 混进异步工具簇，原文未改；另簇 2131099752578028014 unique 6"
+  ],
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Claude Duet 结束研究预览：150 多国付费用户不用排队，主动办公 Agent 正式上线",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-11T00:09:08.000Z",
+      "author": "Anthropic / Claude",
+      "handle": "claudeai",
+      "post_url": "https://x.com/i/status/2131090969177334183",
+      "news_url": "https://x.com/i/trending/2131094629374378285",
+      "blog_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "news_id": "2131094629374378285"
+    },
+    {
+      "rank": 2,
+      "title": "Mintlify V2：文档流量一年里 80% 变成 Agent，Autopilot 自己给文档提 PR",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-10T22:43:42.000Z",
+      "author": "Mintlify",
+      "handle": "mintlify",
+      "post_url": "https://x.com/i/status/2131072003339952348",
+      "news_url": "https://x.com/i/trending/2131156152562196833",
+      "blog_url": "https://www.mintlify.com/blog/mintlify-v2",
+      "news_id": "2131156152562196833"
+    },
+    {
+      "rank": 3,
+      "title": "Tempo 公开内部多人 Agent 平台 Pyramid：60 天 47 万回合，99.9% 工具调用不用等人点头",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-10T22:38:48.000Z",
+      "author": "Tempo / Georgios Konstantopoulos",
+      "handle": "gakonst",
+      "post_url": "https://x.com/i/status/2131096826501812730",
+      "news_url": "https://x.com/i/trending/2131125919678976022",
+      "blog_url": "https://tempo.com/blog/how-we-built-pyramid/",
+      "news_id": "2131125919678976022"
+    },
+    {
+      "rank": 4,
+      "title": "Salesforce 给 CRM 里的 Agent 定价：个人走席位配额，企业 Agent 标准动作 1 美分、高级 10 美分",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-11T00:24:36.000Z",
+      "author": "Rohan Kumar / Salesforce",
+      "handle": "salesforce",
+      "post_url": "https://x.com/i/status/2131128877875376294",
+      "news_url": "https://x.com/i/trending/2131181717759086880",
+      "blog_url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "news_id": "2131181717759086880"
+    },
+    {
+      "rank": 5,
+      "title": "Bland Oatmeal-1：语音 Agent 的对面第一次有了「客户」模型，用你自己的通话来微调",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-11T00:24:24.000Z",
+      "author": "Isaiah Granet / Bland",
+      "handle": "blandais",
+      "post_url": "https://x.com/i/status/2131086795446337748",
+      "news_url": "https://x.com/i/trending/2131176921090179203",
+      "blog_url": "https://www.bland.ai/oatmeal-1",
+      "news_id": "2131176921090179203"
+    },
+    {
+      "rank": 6,
+      "title": "Sculta：给 Agent 的 1.7 MB 无头 3D 引擎，冷启动比 headless Blender 快约 80 倍",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-10T04:16:57.000Z",
+      "author": "wrong-nebula",
+      "handle": "wrongnebula",
+      "post_url": "https://x.com/i/status/2130852577210466393",
+      "news_url": "https://x.com/i/trending/2130875626320187490",
+      "blog_url": "https://github.com/wrong-nebula/sculta",
+      "news_id": "2130875626320187490"
+    },
+    {
+      "rank": 7,
+      "title": "Anthropic 异步工具：慢工具先回 running，Agent 不用盯着测试套件空转",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-10T03:20:14.000Z",
+      "author": "Anthropic",
+      "handle": "AnthropicAI",
+      "post_url": "https://x.com/i/status/2130763921577726006",
+      "news_url": "https://x.com/i/trending/2130860034221330746",
+      "blog_url": "https://claude.com/resources/articles/async-tools",
+      "news_id": "2130860034221330746"
+    },
+    {
+      "rank": 8,
+      "title": "Oolka 融资 4500 万美元：给十亿印度人做个人理财 Agent Dhruva",
+      "cluster_unique_posts": 9,
+      "news_updated_at": "2026-12-10T09:10:07.000Z",
+      "author": "Utkrishta Kumar / Oolka / Z47",
+      "handle": "z47vc",
+      "post_url": "https://x.com/i/status/2130861529935614147",
+      "news_url": "https://x.com/i/trending/2130899961168662891",
+      "blog_url": "https://z47.com/news/z47-backed-oolka-raises-45-million-series-b-personal-finance-ai-agent",
+      "news_id": "2130899961168662891"
+    },
+    {
+      "rank": 9,
+      "title": "FLORA Ivy：在 Figma / Photoshop / Blender 里干活，交回分层可编辑文件",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-11T00:57:06.000Z",
+      "author": "FLORA",
+      "handle": "floradotai",
+      "post_url": "https://x.com/i/status/2131088455060889942",
+      "news_url": "https://x.com/i/trending/2131161263518654643",
+      "blog_url": "https://flora.ai/blog/introducing-ivy",
+      "news_id": "2131161263518654643"
+    },
+    {
+      "rank": 10,
+      "title": "Datadog Dogbase：给 Agent 的实时分析库，带 MCP，私有预览",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-10T22:54:32.000Z",
+      "author": "Datadog",
+      "handle": "datadoghq",
+      "post_url": "https://x.com/i/status/2131086908323512352",
+      "news_url": "https://x.com/i/trending/2131130965909012843",
+      "blog_url": "https://www.datadoghq.com/blog/introducing-dogbase/",
+      "news_id": "2131130965909012843"
+    }
+  ]
+}
