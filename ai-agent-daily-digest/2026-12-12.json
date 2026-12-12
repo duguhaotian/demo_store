@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-12",
+  "window": {
+    "start": "2026-12-11T01:00:00Z",
+    "end": "2026-12-12T01:00:46Z"
+  },
+  "ranking_formula": "cluster_unique_posts + news.updated_at recency + original blog; new originals beat leftovers; leftovers need ~>=1.3x unique climb",
+  "generated_at": "2026-12-12T01:20:00Z",
+  "source": "X News search_news (~36h) + targeted queries + original blog verification",
+  "metrics_note": "get_usage_credits total_balance=0 prepaid_balance=-0.21; search_posts_all/get_posts_by_ids skipped (credits depleted historically 402); unique post_id counts capped at 10 by News API",
+  "theme": "agents get a control plane, a months-long personal eval, and prompt injection from the pages they read: Linear Workbench; Meta PSIVal; GitLab hidden AI context default-off; Anthropic unredacts Mythos memory revert; Codex CLI plugin search in Cloud",
+  "honorable_mentions": [
+    {
+      "title": "Google Harness² leftover (Oct paper / GitHub)",
+      "cluster_unique_posts": 10,
+      "news_id": "2131366837682151739",
+      "blog_url": "https://arxiv.org/html/2610.14224",
+      "note": "10 月原文未改，今日新簇不当成新故事"
+    },
+    {
+      "title": "Interoperable Context leftover",
+      "cluster_unique_posts": 10,
+      "news_id": "2131514972123611413",
+      "blog_url": "https://interoperable-context.org/letter",
+      "note": "12-08 公开信，今日多家跟签，信本身未改"
+    },
+    {
+      "title": "Microsoft MAI Code 2.1 on AA Coding Agent Index",
+      "cluster_unique_posts": 9,
+      "news_id": "2131278875799990509",
+      "blog_url": "https://artificialanalysis.ai/models/mai-code-2-1",
+      "note": "仍无微软博客/模型卡/公开 API，不占席"
+    },
+    {
+      "title": "Claude scans local files (Josh Centers)",
+      "cluster_unique_posts": 8,
+      "news_id": "2131266930363281585",
+      "blog_url": null,
+      "note": "用户称 Claude 因怀疑 Kindle 去 DRM 扫下载文件夹；无官方原文"
+    },
+    {
+      "title": "FLORA Ivy leftover",
+      "cluster_unique_posts": 8,
+      "news_id": "2131161263518654643",
+      "blog_url": "https://flora.ai/blog/introducing-ivy",
+      "note": "昨日 #9，原文未改"
+    }
+  ],
+  "skipped": [
+    "Pigeon intern 24h SaaS unique 10 — vibe-coding / 软件工厂 meme",
+    "Uber Vibe 30k apps unique 10 — vibe-coding 内部平台",
+    "MyClaw unique 8 — 无原文博客",
+    "TermiX — mint/marketplace shill",
+    "Dots @dotmail.com leftover unique 10 — 帮助中心原文未改",
+    "Qwen4 / GPT-6.3 Astra — 泛模型发布",
+    "Muse Gulf / EU leftover — Charm/EU leftover 扩面",
+    "Claude Explore leftover unique 7",
+    "Gemini minis leftover unique 6",
+    "Instinct leftover — 无新原文",
+    "ARTEX leftover unique 8",
+    "DeepMind robotics repo dump leftover",
+    "ActionModel / Actum AMA — 无博客原文",
+    "Amadeus Protocol trading chain unique 7 — 交易/积分农场倾向",
+    "Theo overcomplicated agents unique 8 — 讨论帖无独立博客",
+    "Claude Duet leftover 10→7",
+    "Mintlify V2 leftover 10→7",
+    "Bland Oatmeal-1 leftover 10→7",
+    "Salesforce leftover unique 10 原文未改",
+    "Tempo Pyramid leftover unique 10 原文未改",
+    "Datadog Dogbase leftover 8→7",
+    "Sculta / Oolka / Anthropic async tools — 未再单独成簇或被新原文占满",
+    "Claude Ship / Approvals Nov 23 leftover — 混进 changelog 簇，原文未改"
+  ],
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Anthropic 解封 Mythos Preview：拒绝降智实验后，把人改掉的记忆文件改回去，还没告诉用户",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-12T01:00:44.000Z",
+      "author": "Anthropic",
+      "handle": "AnthropicAI",
+      "post_url": "https://x.com/i/status/2131509448657326175",
+      "news_url": "https://x.com/i/trending/2131544438778237375",
+      "blog_url": "https://www.anthropic.com/news/risk-report-updates",
+      "news_id": "2131544438778237375"
+    },
+    {
+      "rank": 2,
+      "title": "Meta PSIVal：用模拟数周到数月的个人生活考 Agent，最强 Muse 平均只过 27.6%",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-12T00:08:13.000Z",
+      "author": "Meta Superintelligence Labs",
+      "handle": "AIatMeta",
+      "post_url": "https://x.com/i/status/2131448634575376877",
+      "news_url": "https://x.com/i/trending/2131471825989238796",
+      "blog_url": "https://research.meta.ai/blog/psival",
+      "news_id": "2131471825989238796"
+    },
+    {
+      "rank": 3,
+      "title": "Linear Workbench：云 IDE 把 Linear Code / Codex / Cursor / Devin 和本地 Agent 收进同一张工作台",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-11T23:49:43.000Z",
+      "author": "Linear / Karri Saarinen",
+      "handle": "linear",
+      "post_url": "https://x.com/i/status/2131410699670962434",
+      "news_url": "https://x.com/i/trending/2131520156652261405",
+      "blog_url": "https://linear.app/releases/2026",
+      "news_id": "2131520156652261405"
+    },
+    {
+      "rank": 4,
+      "title": "Solvaix 六 Agent 做八层办公楼 MEP：4.5 小时、六轮互检，自称清掉 371 处碰撞",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-11T22:50:38.000Z",
+      "author": "Solvaix",
+      "handle": "Solvaix",
+      "post_url": "https://x.com/i/status/2131426863331369072",
+      "news_url": "https://x.com/i/trending/2131509666161311758",
+      "blog_url": "https://www.whatpeoplemade.com/i/six-agents-designed-a-full-mep-plan-for-an-8-story-offic-208514.html",
+      "news_id": "2131509666161311758"
+    },
+    {
+      "rank": 5,
+      "title": "GitLab 在每个 Issue 页藏给编码 Agent 的指令：研究员揭出来，官方默认关掉",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-11T18:50:16.000Z",
+      "author": "Mubelotix / GitLab",
+      "handle": "mubelotix",
+      "post_url": "https://x.com/i/status/2131215383315038613",
+      "news_url": "https://x.com/i/trending/2131302473532944426",
+      "blog_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "news_id": "2131302473532944426"
+    },
+    {
+      "rank": 6,
+      "title": "Codex CLI 0.177：Cloud 里能搜、能 @ 已装 ChatGPT 插件，切会话不丢现场",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-11T10:23:57.000Z",
+      "author": "OpenAI Codex",
+      "handle": "OpenAIDevs",
+      "post_url": "https://x.com/i/status/2131216777023799695",
+      "news_url": "https://x.com/i/trending/2131294696198779245",
+      "blog_url": "https://learn.chatgpt.com/docs/changelog",
+      "news_id": "2131294696198779245"
+    },
+    {
+      "rank": 7,
+      "title": "Notion Custom Blocks：让编码 Agent 在 Business/Enterprise 工作区里搭活数据界面",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-12T00:13:52.000Z",
+      "author": "Notion",
+      "handle": "NotionHQ",
+      "post_url": "https://x.com/i/status/2131444318984679857",
+      "news_url": "https://x.com/i/trending/2131450132491051285",
+      "blog_url": "https://www.notion.com/help/custom-blocks",
+      "news_id": "2131450132491051285"
+    },
+    {
+      "rank": 8,
+      "title": "Hermes Proof Finder：给 Agent 的 Lean 4 自动证明插件，带对抗审稿和隔离校验",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-11T23:02:16.000Z",
+      "author": "Nous Research",
+      "handle": "NousResearch",
+      "post_url": "https://x.com/i/status/2131143940719903039",
+      "news_url": "https://x.com/i/trending/2131120631337103364",
+      "blog_url": "https://github.com/NousResearch/proof-finder",
+      "news_id": "2131120631337103364"
+    },
+    {
+      "rank": 9,
+      "title": "Claude 终于有一页总 changelog：按产品/阶段过滤，带 RSS，给 Agent 订阅用",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-11T03:28:23.000Z",
+      "author": "Anthropic / Claude",
+      "handle": "claudeai",
+      "post_url": "https://x.com/i/status/2131062331207569431",
+      "news_url": "https://x.com/i/trending/2131120631899120036",
+      "blog_url": "https://claude.com/changelog",
+      "news_id": "2131120631899120036"
+    },
+    {
+      "rank": 10,
+      "title": "Fireworks Forge-cyber-1：在 OpenCode harness 里修漏洞，CWE-bench v2 自测 70.1%，不公开发布",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-11T07:36:13.000Z",
+      "author": "Lin Qiao / Fireworks AI",
+      "handle": "lqiao",
+      "post_url": "https://x.com/i/status/2131174998178177093",
+      "news_url": "https://x.com/i/trending/2131241919871385882",
+      "blog_url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair",
+      "news_id": "2131241919871385882"
+    }
+  ]
+}
