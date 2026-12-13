@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-13",
+  "window": {
+    "start": "2026-12-12T01:00:00Z",
+    "end": "2026-12-13T01:01:04Z"
+  },
+  "ranking_formula": "cluster_unique_posts (distinct post_id, News API cap 10) + news_updated_at + original_blog; new originals beat leftovers; leftovers drop after two near-flat days unless unique ≥1.3×",
+  "generated_at": "2026-12-13T02:15:00Z",
+  "source": "X News search_news",
+  "metrics_note": "X post retrieval credits depleted (total_balance=0, prepaid_balance=-0.21); do not invent likes/impressions. unique is distinct post_id, never raw list length.",
+  "theme": "Models prove conjectures, agents get wrist voice, MCP leaks keys",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "OpenAI 一次放 12 篇数学稿：abc、Schanuel，以及已通过独立 Lean 核验的扩展黎曼",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-13T00:50:00Z",
+      "author": "OpenAI",
+      "handle": "openai",
+      "post_url": "https://x.com/i/status/2131803672946630736",
+      "news_url": "https://x.com/i/trending/2131814327615357266",
+      "blog_url": "https://github.com/openai/math/blob/main/history.md",
+      "news_id": "2131814327615357266"
+    },
+    {
+      "rank": 2,
+      "title": "Hermes Agent 1.0.3：372 个 PR 打成全渠道稳定版，目标卡住会自己再跑",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-13T00:50:00Z",
+      "author": "Nous Research",
+      "handle": "NousResearch",
+      "post_url": "https://x.com/i/status/2131840170697916552",
+      "news_url": "https://x.com/i/trending/2131913054464139482",
+      "blog_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+      "news_id": "2131913054464139482"
+    },
+    {
+      "rank": 3,
+      "title": "Joshua Saxe：百万小时的事故账本说，Agent 越能干，每小时错位伤害越低",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-12T21:11:00Z",
+      "author": "Joshua Saxe",
+      "handle": "joshua_saxe",
+      "post_url": "https://x.com/i/status/2131796572543558039",
+      "news_url": "https://x.com/i/trending/2131857288352632977",
+      "blog_url": "https://joshuasaxe181906.substack.com/p/if-misalignment-is-ai-safetys-main",
+      "news_id": "2131857288352632977"
+    },
+    {
+      "rank": 4,
+      "title": "Grok Bot 上了 Apple Watch：手腕上给 Agent 打电话，字打在表盘上",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-12T17:18:00Z",
+      "author": "Grok Bot",
+      "handle": "bot",
+      "post_url": "https://x.com/i/status/2131129663707898296",
+      "news_url": "https://x.com/i/trending/2131141108126339295",
+      "blog_url": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/",
+      "news_id": "2131141108126339295"
+    },
+    {
+      "rank": 5,
+      "title": "PostHog：MCP 洞接到废弃 SQL 注入，明文 traces 里被拿走 329 把 AI 密钥",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-12T21:55:00Z",
+      "author": "PostHog",
+      "handle": "PostHog",
+      "post_url": "https://x.com/i/status/2131575453400158704",
+      "news_url": "https://x.com/i/trending/2131705384356258235",
+      "blog_url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "news_id": "2131705384356258235"
+    },
+    {
+      "rank": 6,
+      "title": "Reflection Beam 2.0 预训练检查点：还没做 RL，智能体编码已经从 3% 到 36%",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-12T02:54:00Z",
+      "author": "Artificial Analysis",
+      "handle": "ArtificialAnlys",
+      "post_url": "https://x.com/i/status/2131479206303580234",
+      "news_url": "https://x.com/i/trending/2131488034356949146",
+      "blog_url": "https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint",
+      "news_id": "2131488034356949146"
+    },
+    {
+      "rank": 7,
+      "title": "Semi-Privileged Critics：把 VLM 的里程碑和状态词只喂给 critic，真机吞吐 2.64×",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-12T01:24:00Z",
+      "author": "Pieter Abbeel",
+      "handle": "pabbeel",
+      "post_url": "https://x.com/i/status/2131444558345146699",
+      "news_url": "https://x.com/i/trending/2131471822583377984",
+      "blog_url": "https://spc-rl.github.io/",
+      "news_id": "2131471822583377984"
+    },
+    {
+      "rank": 8,
+      "title": "Inside Anthropic 播客开张：入职第一课是「我们不是普通公司」，第二集讲 950 个 Claude Agent 扫酶",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-11T20:56:00Z",
+      "author": "Anthropic",
+      "handle": "AnthropicAI",
+      "post_url": "https://x.com/i/status/2131398848014888976",
+      "news_url": "https://x.com/i/trending/2131412321352478954",
+      "blog_url": "https://www.anthropic.com/podcast",
+      "news_id": "2131412321352478954"
+    },
+    {
+      "rank": 9,
+      "title": "Linear Workbench leftover：云 IDE 把本地/云端 Agent 收进同一张工作台",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-12T06:10:00Z",
+      "author": "Linear",
+      "handle": "linear",
+      "post_url": "https://x.com/i/status/2131410699670962434",
+      "news_url": "https://x.com/i/trending/2131520156652261405",
+      "blog_url": "https://linear.app/releases/2026",
+      "news_id": "2131520156652261405"
+    },
+    {
+      "rank": 10,
+      "title": "Meta PSIVal leftover：用模拟数周到数月的个人生活考 Agent，最强 Muse 平均只过 27.6%",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-12T01:34:00Z",
+      "author": "Meta Superintelligence Labs",
+      "handle": "AIatMeta",
+      "post_url": "https://x.com/i/status/2131448634575376877",
+      "news_url": "https://x.com/i/trending/2131471825989238796",
+      "blog_url": "https://research.meta.ai/blog/psival",
+      "news_id": "2131471825989238796"
+    }
+  ],
+  "honorable_mentions": [
+    {
+      "title": "Solvaix MEP leftover",
+      "cluster_unique_posts": 10,
+      "news_id": "2131504288941899835",
+      "reason": "昨日 #4，12 月 5 日演示原文未改，新原文占满前席后落选"
+    },
+    {
+      "title": "Claude Duet leftover",
+      "cluster_unique_posts": 10,
+      "news_id": "2131819779455406513",
+      "reason": "12-11 原文「等待名单已摘」未改，新簇不当成新故事"
+    },
+    {
+      "title": "Anthropic Model 7 / Mythos leftover",
+      "cluster_unique_posts": 10,
+      "news_id": "2131738279389134921",
+      "reason": "12-10 风险报告原文未改"
+    }
+  ],
+  "skipped": [
+    {
+      "title": "Instinct WhatsApp 下架",
+      "cluster_unique_posts": 8,
+      "news_id": "2131711237759422794",
+      "reason": "无公司博客；既往口径不占席"
+    },
+    {
+      "title": "HarnessMM leftover",
+      "cluster_unique_posts": 10,
+      "news_id": "2131439000917623261",
+      "reason": "微软 10 月论文，原文未改"
+    },
+    {
+      "title": "Alpöge/Claude 黎曼 leftover",
+      "cluster_unique_posts": 10,
+      "news_id": "2131771406341767508",
+      "reason": "11 月 20 日 Lean 库，原文未改"
+    },
+    {
+      "title": "GitLab hidden AI leftover",
+      "reason": "昨日 #5，独立帖 10→7，未达 1.3×"
+    },
+    {
+      "title": "Notion Custom Blocks leftover",
+      "reason": "昨日 #7，独立帖持平"
+    },
+    {
+      "title": "Hermes Proof Finder leftover",
+      "reason": "昨日 #8，独立帖持平；1.0.3 是另一条"
+    },
+    {
+      "title": "Interoperable Context leftover",
+      "reason": "12-08 公开信未改"
+    }
+  ]
+}
