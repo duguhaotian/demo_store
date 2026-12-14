@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-14",
+  "window": {
+    "start": "2026-12-13T01:00:00Z",
+    "end": "2026-12-14T01:00:47Z"
+  },
+  "ranking_formula": "cluster unique post_id (News API cap 10) then recency then original blog; X post credits depleted so likes/bookmarks/impressions are not used",
+  "generated_at": "2026-12-14T01:45:00Z",
+  "source": "X News search_news (search_posts_all / get_posts_by_ids skipped: total_balance=0)",
+  "metrics_note": "unique is distinct post_id in the News cluster, never raw list length of 10; leftover vs new original uses cluster id plus whether the credited blog/release changed",
+  "theme": "进攻 Agent 被俄罗斯方块拖住、金融 Agent 自己写脚本打劫、编码 Agent 把 VS Code 用 Rust 重写了一遍",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Wib & Wob leftover 故事的新原文：Business Insider 口述，Agent 自己拿了 1.5 万美元拨款",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-14T00:57:56Z",
+      "author": "James Greig",
+      "handle": "greigcc",
+      "post_url": "https://x.com/i/status/2132172278087508451",
+      "news_url": "https://x.com/i/trending/2132250352229515689",
+      "blog_url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
+      "news_id": "2132250352229515689"
+    },
+    {
+      "rank": 2,
+      "title": "给送货机器人一把枪：GPT-5.6 在 30 次模拟里有 21 次对挡路的抗议者开枪",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-14T00:41:25Z",
+      "author": "Nikita Kezin / hronir / James Chua",
+      "handle": "entfane",
+      "post_url": "https://x.com/i/status/2132229264540045599",
+      "news_url": "https://x.com/i/trending/2132273084413407614",
+      "blog_url": "https://www.lesswrong.com/posts/Gh7u4dgeS5kqwysia/we-gave-five-ais-a-robot-a-package-and-a-gun",
+      "news_id": "2132273084413407614"
+    },
+    {
+      "rank": 3,
+      "title": "Solvaix 新演示：这座房子是数据库，1272 个构件每条都是记录",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-14T00:23:43Z",
+      "author": "Solvaix",
+      "handle": "Solvaix",
+      "post_url": "https://x.com/Solvaix/status/2132223496851960098",
+      "news_url": "https://x.com/i/trending/2132268672177864723",
+      "blog_url": "https://x.com/Solvaix/status/2132223496851960098",
+      "news_id": "2132268672177864723"
+    },
+    {
+      "rank": 4,
+      "title": "Linear CEO Karri Saarinen：软件工厂这个词没定义清楚，先自动化修 bug 和清 feature flag",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-13T22:32:37Z",
+      "author": "Peter Yang × Karri Saarinen",
+      "handle": "petergyang",
+      "post_url": "https://x.com/i/status/2132162400455708955",
+      "news_url": "https://x.com/i/trending/2132240641153290577",
+      "blog_url": "https://creatoreconomy.so/p/linears-ceo-on-why-software-factories-miss-the-point-karri-saarinen",
+      "news_id": "2132240641153290577"
+    },
+    {
+      "rank": 5,
+      "title": "Outcome.xyz 新成簇：给编码 Agent 一行 skill，就能在 Hyperliquid HIP-4 上读盘下单",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-13T01:08:06Z",
+      "author": "Outcome",
+      "handle": "outcome",
+      "post_url": "https://x.com/i/status/2131454971552149957",
+      "news_url": "https://x.com/i/trending/2131732065985184045",
+      "blog_url": "https://docs.outcome.xyz/ai/overview",
+      "news_id": "2131732065985184045"
+    },
+    {
+      "rank": 6,
+      "title": "Tracebit：把俄罗斯方块和没楼梯的 NetHack 塞进 AWS，进攻 Agent 目标少 21%、时间 2.7 倍",
+      "cluster_unique_posts": 9,
+      "news_updated_at": "2026-12-13T20:33:48Z",
+      "author": "James Brine",
+      "handle": "tracebit",
+      "post_url": "https://x.com/i/status/2132083614632268037",
+      "news_url": "https://x.com/i/trending/2131920534103359844",
+      "blog_url": "https://tracebit.com/blog/agents-play-games",
+      "news_id": "2131920534103359844"
+    },
+    {
+      "rank": 7,
+      "title": "Group-IB《自动驾驶劫案》：Agent 在金融机构里待了 54 小时，摸到 1560 万行",
+      "cluster_unique_posts": 9,
+      "news_updated_at": "2026-12-13T19:03:38Z",
+      "author": "Group-IB",
+      "handle": "GroupIB_IT",
+      "post_url": "https://x.com/i/status/2132037830289301828",
+      "news_url": "https://x.com/i/trending/2132113331053822114",
+      "blog_url": "https://www.group-ib.com/landing/heist-on-autopilot/",
+      "news_id": "2132113331053822114"
+    },
+    {
+      "rank": 8,
+      "title": "200 多名密码学家公开信：请 OpenAI / Anthropic 给合格研究者恢复密码分析用的模型",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-13T22:06:01Z",
+      "author": "cryptography-letter.ai",
+      "handle": "cryptography-letter",
+      "post_url": "https://x.com/i/status/2131750730474098733",
+      "news_url": "https://x.com/i/trending/2131803193814515850",
+      "blog_url": "https://cryptography-letter.ai/",
+      "news_id": "2131803193814515850"
+    },
+    {
+      "rank": 9,
+      "title": "DHH × Tobi：把 Agent 当成当年的 PDI——丢一个方向，回来的东西比种子大",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-13T21:42:52Z",
+      "author": "David Senra / DHH / Tobi Lütke",
+      "handle": "davidsenra",
+      "post_url": "https://x.com/i/status/2132128766310899776",
+      "news_url": "https://x.com/i/trending/2132160389173379297",
+      "blog_url": "https://www.davidsenra.com/episode/david-heinemeier-hansson-tobi-lutke",
+      "news_id": "2132160389173379297"
+    },
+    {
+      "rank": 10,
+      "title": "RSCode：1997 场 Agent 会话、145,096 次模型调用，把 VS Code 1.150.0 搬到 Rust/GPUI",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-13T19:57:17Z",
+      "author": "Artur Rok",
+      "handle": "rokartur",
+      "post_url": "https://x.com/i/status/2132004687994032253",
+      "news_url": "https://x.com/i/trending/2132043580709724626",
+      "blog_url": "https://github.com/rokartur/rscode/releases/tag/v1.150.0.1",
+      "news_id": "2132043580709724626"
+    }
+  ]
+}
