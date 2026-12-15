@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-15",
+  "window": {
+    "start": "2026-12-14T01:00:00Z",
+    "end": "2026-12-15T01:03:03Z"
+  },
+  "ranking_formula": "cluster unique post_id (News API cap 10) then recency then original blog; X post credits depleted so likes/bookmarks/impressions are not used",
+  "generated_at": "2026-12-15T01:45:00Z",
+  "source": "X News search_news (search_posts_all / get_posts_by_ids skipped: total_balance=0)",
+  "metrics_note": "unique is distinct post_id in the News cluster, never raw list length of 10; leftover vs new original uses cluster id plus whether the credited blog/release changed; when more than ten unique-10 new originals exist, recency of news_updated_at breaks the tie",
+  "theme": "电脑被 Agent 接管、人类消失后 Neon 自己布哨、沙箱注册几乎全灭",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "OpenAI Skydive：对着 Mac 说话，computer use 默认档快 17 倍、最快档快 26 倍",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-15T00:59:51Z",
+      "author": "OpenAI",
+      "handle": "OpenAI",
+      "post_url": "https://x.com/i/status/2132557293476823050",
+      "news_url": "https://x.com/i/trending/2132556726100791628",
+      "blog_url": "https://openai.com/index/meet-skydive/",
+      "news_id": "2132556726100791628"
+    },
+    {
+      "rank": 2,
+      "title": "OpenAI：不做闭环递归自我改进，RSI 团队改名 Research Intelligence",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-15T00:59:49Z",
+      "author": "Kai Chen",
+      "handle": "OpenAI",
+      "post_url": "https://x.com/i/status/2132598054641705316",
+      "news_url": "https://x.com/i/trending/2132635362560286853",
+      "blog_url": "https://openai.com/index/preserving-human-understanding/",
+      "news_id": "2132635362560286853"
+    },
+    {
+      "rank": 3,
+      "title": "ChatGPT 把 Chat 和 Work 收进同一对话，和 Codex 共用额度",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-15T00:59:48Z",
+      "author": "OpenAI",
+      "handle": "OpenAI",
+      "post_url": "https://x.com/i/status/2132537083780825269",
+      "news_url": "https://x.com/i/trending/2132630910763688115",
+      "blog_url": "https://learn.chatgpt.com/docs/whats-new/chat-and-work",
+      "news_id": "2132630910763688115"
+    },
+    {
+      "rank": 4,
+      "title": "Photon《2026 个人 Agent 消息报告》：人和 Agent 每月大约 2.5 亿条消息",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-15T00:40:30Z",
+      "author": "Julie Chen",
+      "handle": "0xJuliechen",
+      "post_url": "https://x.com/i/status/2132558834640302589",
+      "news_url": "https://x.com/i/trending/2132602000084766806",
+      "blog_url": "https://photon.codes/2026-personal-agent-messaging-report",
+      "news_id": "2132602000084766806"
+    },
+    {
+      "rank": 5,
+      "title": "Vechen《Silent Earth》：假互联网上人类 2027 年消失，Gemini 4 Neon 三次都自己布哨",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-15T00:23:00Z",
+      "author": "vechen",
+      "handle": "miu21590",
+      "post_url": "https://x.com/i/status/2132540236404273405",
+      "news_url": "https://x.com/i/trending/2132630910751183325",
+      "blog_url": "https://octopus-os.si/experiments/silent-earth/",
+      "news_id": "2132630910751183325"
+    },
+    {
+      "rank": 6,
+      "title": "Claude 主屏幕小组件：用一句话在 iPhone / Android 上做一个 beta 插件",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-15T00:09:11Z",
+      "author": "Anthropic",
+      "handle": "claudeai",
+      "post_url": "https://x.com/i/status/2132534213522149429",
+      "news_url": "https://x.com/i/trending/2132546363070275602",
+      "blog_url": "https://claude.com/resources/articles/make-widgets",
+      "news_id": "2132546363070275602"
+    },
+    {
+      "rank": 7,
+      "title": "Scope 沙箱 AX：30 家供应商、9797 场，平均成功率 2.9%",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-15T00:04:29Z",
+      "author": "Anand Paj / Scope",
+      "handle": "anandPa94",
+      "post_url": "https://x.com/i/status/2132558271320100925",
+      "news_url": "https://x.com/i/trending/2132621437446111607",
+      "blog_url": "https://www.tryscope.com/blog/can-ai-agents-sign-up-and-use-your-sandbox",
+      "news_id": "2132621437446111607"
+    },
+    {
+      "rank": 8,
+      "title": "Hermes Agent v1.0.4：146 个 PR 打成全渠道稳定版",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-14T23:45:54Z",
+      "author": "teknium",
+      "handle": "NousResearch",
+      "post_url": "https://x.com/i/status/2132552161389318428",
+      "news_url": "https://x.com/i/trending/2132621438729470285",
+      "blog_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4",
+      "news_id": "2132621438729470285"
+    },
+    {
+      "rank": 9,
+      "title": "LangChain 把 LangSmith Chat 重写成持久 Agent Engine",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-14T23:06:42Z",
+      "author": "LangChain",
+      "handle": "LangChainAI",
+      "post_url": "https://x.com/i/status/2132587857533690062",
+      "news_url": "https://x.com/i/trending/2132611673215111604",
+      "blog_url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+      "news_id": "2132611673215111604"
+    },
+    {
+      "rank": 10,
+      "title": "Future AGI Omega：Apache-2.0 长程多 Agent 运行时，Studio / TUI / Memory 打成一套",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-14T23:06:36Z",
+      "author": "Nikhil Pareek",
+      "handle": "futureagi",
+      "post_url": "https://x.com/i/status/2132530510383788200",
+      "news_url": "https://x.com/i/trending/2132606843683995860",
+      "blog_url": "https://futureagi.com/blog/introducing-omega-open-source-framework-long-running-agents/",
+      "news_id": "2132606843683995860"
+    }
+  ]
+}
