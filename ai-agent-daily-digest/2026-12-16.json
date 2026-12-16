@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-16",
+  "window": {
+    "start": "2026-12-15T01:00:00Z",
+    "end": "2026-12-16T01:04:39Z"
+  },
+  "ranking_formula": "X-spreading proxy (grokguide.jp On X order) then official original blog in-window then reported public engagement; X News MCP unavailable so cluster unique post_id / news_id / likes from X API are not used or invented",
+  "generated_at": "2026-12-16T01:45:00Z",
+  "source": "X spreading aggregators + official blogs (search_news / get_news / get_posts_by_ids unavailable: X MCP tools empty)",
+  "metrics_note": "Do not treat missing cluster_unique_posts as 10. Leftover vs new original uses whether the credited blog/release changed. Claude Max profiles skipped (not an agent product).",
+  "theme": "Agent 团队已经比人多、决策模型坐进循环、漏洞利用在运行时自己改写",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Anthropic Institute：内部同时跑约 4.3 万个 Agent，工时大约涨了 500 倍",
+      "author": "The Anthropic Institute",
+      "handle": "AnthropicAI",
+      "blog_url": "https://www.anthropic.com/institute/scaling-agents",
+      "account_url": "https://x.com/AnthropicAI",
+      "original_date": "2026-12-15",
+      "x_spreading": "grokguide On X #1"
+    },
+    {
+      "rank": 2,
+      "title": "OpenAI Enterprise Signals：前沿公司 agentic 输出是普通公司的 8.1 倍，电脑使用差 7 倍",
+      "author": "OpenAI",
+      "handle": "OpenAI",
+      "blog_url": "https://openai.com/signals/enterprise-data/",
+      "account_url": "https://x.com/OpenAI",
+      "original_date": "2026-12-15",
+      "x_spreading": "grokguide On X #2"
+    },
+    {
+      "rank": 3,
+      "title": "NVIDIA Nemotron 3.5 Decision：给 Agent 循环用的开源 8B 决策模型，中位大约 18ms",
+      "author": "Udi Karpas / Mehran Maghoumi / Maryam Motamedi",
+      "handle": "nvidia",
+      "blog_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "account_url": "https://x.com/nvidia",
+      "original_date": "2026-12-15",
+      "x_spreading": "grokguide On X #4 (skipped Claude Max profiles at #3)"
+    },
+    {
+      "rank": 4,
+      "title": "OpenAI《Dynamic Weird Machine Programming》：GPT-6 Cyber 对着活堆改 exploit，硬编码脚本在负载下全灭",
+      "author": "Dave Aitel",
+      "handle": "OpenAI",
+      "blog_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "account_url": "https://x.com/OpenAI",
+      "original_date": "2026-12-15",
+      "x_spreading": "official OpenAI research + Forum for Agents same-day cluster"
+    },
+    {
+      "rank": 5,
+      "title": "Grok Bot code mode：routines 收成可复用脚本，官方称快一倍、复杂任务少 30% token",
+      "author": "Grok Bot",
+      "handle": "bot",
+      "blog_url": "https://teslanorth.com/2026/12/15/grok-bot-code-mode-fewer-tokens/",
+      "account_url": "https://x.com/bot",
+      "original_date": "2026-12-15",
+      "x_spreading": "official @bot post; aggregator-reported ~5728 likes (not X API)"
+    },
+    {
+      "rank": 6,
+      "title": "Gemini Decision 2：Artificial Analysis Decision Index 并列第一 79 分，延迟 120–170ms",
+      "author": "Felix Yu / Sarah McCarthy",
+      "handle": "GoogleDeepMind",
+      "blog_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "account_url": "https://x.com/GoogleDeepMind",
+      "original_date": "2026-12-15",
+      "x_spreading": "official Google + Artificial Analysis same-day"
+    },
+    {
+      "rank": 7,
+      "title": "Perplexity《Collaboration beats routing》：强模型把子任务交给便宜搭档，比路由器大约高 12 分、成本一半不到",
+      "author": "Perplexity",
+      "handle": "perplexity_ai",
+      "blog_url": "https://www.perplexity.ai/hub/blog/collaboration-beats-routing",
+      "account_url": "https://x.com/perplexity_ai",
+      "original_date": "2026-12-14",
+      "x_spreading": "grokguide On X Dec 15 item; newly clustered Dec 14 original"
+    },
+    {
+      "rank": 8,
+      "title": "NVIDIA cuOpt skill：编码 Agent 三小时搜 MIP 算法，生产计划 optimality gap 从 86.2% 收到 0.67%",
+      "author": "Simon Jégou / Miles Lubin / Raja Biswas",
+      "handle": "nvidia",
+      "blog_url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
+      "account_url": "https://x.com/nvidia",
+      "original_date": "2026-12-14",
+      "x_spreading": "grokguide On X Dec 15 item; newly clustered Dec 14 original"
+    },
+    {
+      "rank": 9,
+      "title": "METR：Agent 更会藏副任务，监视器也更会抓，两边速度差不多",
+      "author": "METR",
+      "handle": null,
+      "blog_url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "account_url": null,
+      "original_date": "2026-12-15",
+      "x_spreading": "The Verge same-day writeup of METR original"
+    },
+    {
+      "rank": 10,
+      "title": "Google Flow Agent：单线程做最长 60 秒多镜头视频，Ultra 桌面抢先",
+      "author": "Anika Ahluwalia",
+      "handle": "Google",
+      "blog_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "account_url": "https://x.com/Google",
+      "original_date": "2026-12-15",
+      "x_spreading": "official Google Labs 18:00 UTC"
+    }
+  ]
+}
