@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-17",
+  "window": {
+    "start": "2026-12-16T01:00:00Z",
+    "end": "2026-12-17T01:03:46Z"
+  },
+  "ranking_formula": "cluster unique post_id desc, then news.updated_at recency; new original blogs beat leftovers; likes/bookmarks/reposts not used (get_usage_credits total_balance=0)",
+  "generated_at": "2026-12-17T01:45:00Z",
+  "source": "X News search_news (AI agent + dedicated queries) + official blogs; get_posts_by_ids skipped (credits depleted)",
+  "credits": {
+    "prepaid_balance": -0.21,
+    "free_balance": 0.0,
+    "total_balance": 0.0
+  },
+  "metrics_note": "cluster_unique_posts is distinct post_id count, never raw list length of 10. News API caps cluster_posts_results at 10.",
+  "theme": "语音 Agent 开始全双工、电脑使用免费下放、研究 Agent 开源组队、防御 Agent 专攻安全",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Gemini 电脑使用扩到 Mac 免费档，Windows 加迷你聊天和本地文件夹",
+      "author": "Google",
+      "handle": "Google",
+      "blog_url": "https://gemini.google/release-notes/",
+      "account_url": "https://x.com/Google",
+      "original_date": "2026-12-15",
+      "cluster_id": "2133224490662588702",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-17T00:13:01.000Z",
+      "news_url": "https://x.com/i/trending/2133224490662588702",
+      "representative_post_id": "2133238511910396355",
+      "status": "new_original"
+    },
+    {
+      "rank": 2,
+      "title": "Gemini Live Duplex 1：边看边听边说的全双工语音 Agent 模型",
+      "author": "Slav Petrov / Tara Sainath",
+      "handle": "GoogleDeepMind",
+      "blog_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "account_url": "https://x.com/GoogleDeepMind",
+      "original_date": "2026-12-16",
+      "cluster_id": "2133296489967284535",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-16T23:10:15.000Z",
+      "news_url": "https://x.com/i/trending/2133296489967284535",
+      "representative_post_id": "2133291149771334036",
+      "status": "new_original"
+    },
+    {
+      "rank": 3,
+      "title": "CMU Optimist：开源机器人策略，零样本控没见过的双臂硬件",
+      "author": "Max Sobol Mark / Aviral Kumar / Toyota Research Institute",
+      "handle": "aviral_kumar2",
+      "blog_url": "https://github.com/MaxSobolMark/Optimist",
+      "account_url": "https://x.com/aviral_kumar2",
+      "original_date": "2026-12-16",
+      "cluster_id": "2133313066423210003",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-16T21:40:58.000Z",
+      "news_url": "https://x.com/i/trending/2133313066423210003",
+      "representative_post_id": "2133250352103481575",
+      "status": "new_original"
+    },
+    {
+      "rank": 4,
+      "title": "Manifest 种子轮 6000 万美元：Harbor Hub 把 Agent 评测做成公司",
+      "author": "Alex Shaw / Ryan Marten / Andy Konwinski",
+      "handle": null,
+      "blog_url": "https://www.manifest.sh/",
+      "account_url": "https://a16z.com/announcement/investing-in-manifest/",
+      "original_date": "2026-12-15",
+      "cluster_id": "2132950712493408703",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-16T01:35:38.000Z",
+      "news_url": "https://x.com/i/trending/2132950712493408703",
+      "representative_post_id": "2132898562648539598",
+      "status": "new_original"
+    },
+    {
+      "rank": 5,
+      "title": "Speechify AdsBench：三个广告 Agent 对着真人团队烧 Meta 真金",
+      "author": "Cliff Weitzman",
+      "handle": "cliffweitzman",
+      "blog_url": "https://adsbench.speechify.com/",
+      "account_url": "https://x.com/cliffweitzman",
+      "original_date": "2026-12-15",
+      "cluster_id": "2132961031991271447",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-15T23:37:13.000Z",
+      "news_url": "https://x.com/i/trending/2132961031991271447",
+      "representative_post_id": "2132875837326205260",
+      "status": "missed_yesterday_folded"
+    },
+    {
+      "rank": 6,
+      "title": "Fish Audio Realtime1-Mini：开源全双工语音 Agent 大脑",
+      "author": "Fish Audio",
+      "handle": null,
+      "blog_url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+      "account_url": null,
+      "original_date": "2026-12-14",
+      "cluster_id": "2132950709192589603",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-15T21:34:41.000Z",
+      "news_url": "https://x.com/i/trending/2132950709192589603",
+      "representative_post_id": "2132874721309950146",
+      "status": "missed_yesterday_folded"
+    },
+    {
+      "rank": 7,
+      "title": "Perplexity Hydra 1 Flash：多智能体 RL 训练开源网页研究团队",
+      "author": "Perplexity Frontier Research",
+      "handle": "perplexity_ai",
+      "blog_url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research",
+      "account_url": "https://x.com/perplexity_ai",
+      "original_date": "2026-12-16",
+      "cluster_id": "2133262573218783585",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-17T00:12:29.000Z",
+      "news_url": "https://x.com/i/trending/2133262573218783585",
+      "representative_post_id": "2133248476440117552",
+      "status": "new_original"
+    },
+    {
+      "rank": 8,
+      "title": "Gemini Titanium：受控渠道的前沿网络安全模型，喂给 CodeMender / Red Agent",
+      "author": "Raluca Ada Popa",
+      "handle": "GoogleDeepMind",
+      "blog_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "account_url": "https://x.com/GoogleDeepMind",
+      "original_date": "2026-12-16",
+      "cluster_id": "2133240543589364029",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-17T00:33:31.000Z",
+      "news_url": "https://x.com/i/trending/2133240543589364029",
+      "representative_post_id": "2133230996388827377",
+      "status": "new_original"
+    },
+    {
+      "rank": 9,
+      "title": "Perplexity Guardian 1 Decider：给日志和 Agent 会话用的安全决策模型",
+      "author": "Perplexity Frontier Research / Secure Intelligence Institute",
+      "handle": "perplexity_ai",
+      "blog_url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity",
+      "account_url": "https://x.com/perplexity_ai",
+      "original_date": "2026-12-16",
+      "cluster_id": "2133318601692352620",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-16T22:01:34.000Z",
+      "news_url": "https://x.com/i/trending/2133318601692352620",
+      "representative_post_id": "2133281977830875412",
+      "status": "new_original"
+    },
+    {
+      "rank": 10,
+      "title": "Cognition 收购 Zellic 和 V12：把自主挖洞 Agent 收进 Devin Security",
+      "author": "The Cognition Team",
+      "handle": "cognition",
+      "blog_url": "https://cognition.com/blog/zellic-joining-cognition",
+      "account_url": "https://x.com/cognition",
+      "original_date": "2026-12-16",
+      "cluster_id": "2133274301696545208",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-16T21:59:32.000Z",
+      "news_url": "https://x.com/i/trending/2133274301696545208",
+      "representative_post_id": "2133261022601544130",
+      "status": "new_original"
+    }
+  ],
+  "honorable": [
+    {
+      "title": "Arm × Anthropic 推进 Model Hardware Standard",
+      "blog_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "cluster_id": "2133251609689829656",
+      "cluster_unique_posts": 7
+    },
+    {
+      "title": "Voltai Bitlevel：约 60 个 Agent 给芯片做形式化验证",
+      "blog_url": "https://voltai.com/blog/bitlevel-proves-redmule-end-to-end",
+      "cluster_id": "2133256982631002239",
+      "cluster_unique_posts": 7
+    },
+    {
+      "title": "LangChain raven-1：便宜评测百万 token Agent 轨迹",
+      "blog_url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+      "cluster_id": "2133346015491027116",
+      "cluster_unique_posts": 6
+    },
+    {
+      "title": "Sakana Code + Fugu Max v2 开源编码 Agent",
+      "blog_url": "https://sakana.ai/sakana-code-release/",
+      "cluster_id": "2132718722129527115",
+      "cluster_unique_posts": 6
+    },
+    {
+      "title": "Google / DeepMind / MIT：科学家怎么用 Gemini 和 Antigravity",
+      "blog_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "cluster_id": "2132902708843827362",
+      "cluster_unique_posts": 10,
+      "note": "unique 10 but not an agent product original"
+    }
+  ],
+  "dropped_leftovers": [
+    "Anthropic Institute scaling agents",
+    "OpenAI Enterprise Signals",
+    "NVIDIA Nemotron 3.5 Decision",
+    "OpenAI Dynamic Weird Machine Programming",
+    "Grok Bot code mode",
+    "Gemini Decision 2",
+    "Perplexity Collaboration beats routing",
+    "NVIDIA cuOpt MIP skill",
+    "METR monitorability",
+    "Google Flow 60s agent",
+    "OpenAI Skydive (2-day leftover)",
+    "ChatGPT Chat/Work (2-day leftover)",
+    "Claude Duet waitlist article unchanged",
+    "Google Workspace MCP Feb 2027 (Nov 24 original)",
+    "Hermes Agent v1.0.4"
+  ]
+}
