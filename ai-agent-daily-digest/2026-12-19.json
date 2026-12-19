@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-19",
+  "window": {
+    "start": "2026-12-18T01:00:00Z",
+    "end": "2026-12-19T01:05:00Z"
+  },
+  "ranking_formula": "cluster_unique_posts + news.updated_at recency + has_original_blog (post-level public_metrics unavailable)",
+  "generated_at": "2026-12-19T01:45:00Z",
+  "source": "X News search_news (~48h) + dedicated queries + public blog cross-check",
+  "metrics_note": "get_usage_credits total_balance=0 (prepaid_balance -0.21). Did not invent likes/bookmarks/reposts/quotes/impressions. Ranked by distinct cluster post_id then news.updated_at.",
+  "credits": {
+    "total_balance": 0.0,
+    "prepaid_balance": -0.21,
+    "free_balance": 0.0
+  },
+  "theme": "编码 Agent 的脚手架和验证层（Bionic harness、TLA-ts）与实验室里 Agent 替人做研究设计（OpenAI oversight、Claude Conjectures）同一天碰头；交易、3D、仿真工具把 Agent 接到真实动作（Robinhood MCP、Voyager Cloud、Matrix 3D）。",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Robinhood：把 Muse / ChatGPT / Grok Bot 接到交易 MCP",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-19T00:53:19.000Z",
+      "author": "Robinhood",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2133975208067563574",
+      "news_url": "https://x.com/i/trending/2133987293996196056",
+      "blog_url": "https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/",
+      "news_id": "2133987293996196056",
+      "note": "folded 12-17 original; generic dump missed"
+    },
+    {
+      "rank": 2,
+      "title": "DexTutor：编码 Agent 教机器人灵巧操作，58/66 胜过遥操作 40/66",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-19T00:16:09.000Z",
+      "author": "Chuang Gan",
+      "handle": "gan_chuang",
+      "post_url": "https://x.com/i/status/2134006689942704281",
+      "news_url": "https://x.com/i/trending/2134077314229305503",
+      "blog_url": "https://x.com/gan_chuang/status/2134006689942704281",
+      "news_id": "2134077314229305503"
+    },
+    {
+      "rank": 3,
+      "title": "OpenAI：实验室里研究人员跟不上 Codex 的研究设计决策",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-19T00:15:23.000Z",
+      "author": "OpenAI",
+      "handle": "OpenAI",
+      "post_url": "https://x.com/i/status/2134016302587035725",
+      "news_url": "https://x.com/i/trending/2134035953945596254",
+      "blog_url": "https://openai.com/index/human-oversight-of-ai-research",
+      "news_id": "2134035953945596254"
+    },
+    {
+      "rank": 4,
+      "title": "LM Studio Bionic：Hugging Face Harness Leaderboard 性能并列第一",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-18T19:49:08.000Z",
+      "author": "LM Studio",
+      "handle": "lmstudio",
+      "post_url": "https://x.com/i/status/2133979829326233969",
+      "news_url": "https://x.com/i/trending/2134009666480771304",
+      "blog_url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+      "news_id": "2134009666480771304"
+    },
+    {
+      "rank": 5,
+      "title": "TLA-ts：把 TypeScript 译成 TLA+，给编码 Agent 做形式化验证",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-18T19:06:57.000Z",
+      "author": "Aiden Bai",
+      "handle": "aidenyb",
+      "post_url": "https://x.com/i/status/2133966772025901418",
+      "news_url": "https://x.com/i/trending/2133998534798241963",
+      "blog_url": "https://www.tla-ts.com/",
+      "news_id": "2133998534798241963"
+    },
+    {
+      "rank": 6,
+      "title": "OpenAI：ChatGPT for Marketing，一条对话接近 50 个营销工具",
+      "cluster_unique_posts": 9,
+      "news_updated_at": "2026-12-18T23:15:31.000Z",
+      "author": "OpenAI",
+      "handle": "OpenAI",
+      "post_url": "https://x.com/i/status/2134039032632135764",
+      "news_url": "https://x.com/i/trending/2134020370080391561",
+      "blog_url": "https://openai.com/index/market-beyond-your-means/",
+      "news_id": "2134020370080391561"
+    },
+    {
+      "rank": 7,
+      "title": "Voyager Cloud：编码 Agent 租云 GPU 跑 Blender / Unreal，渲染最多快 20 倍",
+      "cluster_unique_posts": 9,
+      "news_updated_at": "2026-12-18T03:11:56.000Z",
+      "author": "Voyager",
+      "handle": null,
+      "post_url": "https://x.com/i/status/2133631906994344108",
+      "news_url": "https://x.com/i/trending/2133760378563866988",
+      "blog_url": "https://voyager.so/cloud",
+      "news_id": "2133760378563866988"
+    },
+    {
+      "rank": 8,
+      "title": "Anthropic Claude Conjectures：Agent 群挖基因组，配套最多 1 亿美元验证经费",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-18T23:36:10.000Z",
+      "author": "Anthropic",
+      "handle": "AnthropicAI",
+      "post_url": "https://x.com/i/status/2133613460378243115",
+      "news_url": "https://x.com/i/trending/2133621615946805463",
+      "blog_url": "https://www.anthropic.com/conjectures",
+      "news_id": "2133621615946805463",
+      "note": "folded 12-17 original missed by 12-18 digest"
+    },
+    {
+      "rank": 9,
+      "title": "Venice 收购 Lithos / Fabro：开源编码 Agent 编排引擎，Chad Fowler 任 CTO",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-18T23:57:39.000Z",
+      "author": "Venice AI",
+      "handle": "VeniceAI",
+      "post_url": "https://x.com/i/status/2133595279777800409",
+      "news_url": "https://x.com/i/trending/2133616084012155204",
+      "blog_url": "https://x.com/VeniceAI/status/2133595279777800409",
+      "news_id": "2133616084012155204",
+      "note": "folded 12-17 original missed by 12-18 digest"
+    },
+    {
+      "rank": 10,
+      "title": "Midcentury Matrix 3D Agent：自做物理实验的仿真 Agent，接触面覆盖 99.9%",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-18T20:07:21.000Z",
+      "author": "Midcentury",
+      "handle": "MidcenturyAI",
+      "post_url": "https://x.com/i/status/2133955680943919200",
+      "news_url": "https://x.com/i/trending/2134014967049515152",
+      "blog_url": "https://www.midcentury.xyz/",
+      "news_id": "2134014967049515152"
+    }
+  ],
+  "honorable": [
+    {
+      "title": "Thinking Machines TinkerBench：Agent 用 250 美元额度微调小模型",
+      "cluster_unique_posts": 6,
+      "news_id": "2134062125974999195",
+      "blog_url": "https://thinkingmachines.ai/news/tinkerbench",
+      "news_updated_at": "2026-12-18T23:18:46.000Z"
+    },
+    {
+      "title": "Factory CVE Remediation Workstream：3.2 万条发现、约 1.2 万已验证修复",
+      "cluster_unique_posts": 6,
+      "news_id": "2134035951785570414",
+      "blog_url": "https://factory.com/news/cve-remediation-workstream",
+      "news_updated_at": "2026-12-18T21:29:45.000Z"
+    },
+    {
+      "title": "Vertical 1500 万美元种子轮：硬件工程自主 Agent",
+      "cluster_unique_posts": 7,
+      "news_id": "2133584521362632884",
+      "note": "12-17 original missed 12-18; unique 7 but lost seat on recency to Venice / Matrix",
+      "news_updated_at": "2026-12-17T18:23:50.000Z"
+    }
+  ],
+  "skipped": [
+    "Gemini Agent leftover unique 10 cluster 2133632304140648459 (same 4-country launch)",
+    "Anthropic Institute 43000 agents leftover unique 10 cluster 2133905803316748455 (12-16 original unchanged)",
+    "Gemini Titanium leftover unique 10 cluster 2133240543589364029",
+    "Hydra 1 Flash leftover unique 8",
+    "Claude Duet leftover unique 8 (GA + multi-account incremental)",
+    "OpenAI Skydive leftover unique 10",
+    "Chat/Work quota merge leftover unique 10",
+    "IBM Bob leftover meme unique 7",
+    "TasteBench unique 10 not an agent product",
+    "FlashProve unique 10 model verification not agent product",
+    "AA Intelligence Index v5.1 unique 10 model ranking",
+    "TermiX unique 8 mint/score-farming",
+    "Markov M1 no company blog"
+  ],
+  "dropped_2day_leftovers": [
+    "Claude Code best practices",
+    "Physical Intelligence pi1",
+    "Devin Neon vs Opus",
+    "Replit acquires Cline",
+    "Raycast Agents unique 8 leftover",
+    "Revyl unique 8 leftover",
+    "Inkling Interaction unique 7 leftover",
+    "Hermes Mobile unique 8 leftover",
+    "Eon Era unique 7 leftover",
+    "SmolSwarm-9B unique 7 leftover"
+  ]
+}
