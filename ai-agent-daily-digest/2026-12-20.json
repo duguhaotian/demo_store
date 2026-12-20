@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-20",
+  "window": {
+    "start": "2026-12-19T01:00:00Z",
+    "end": "2026-12-20T01:05:00Z"
+  },
+  "ranking_formula": "new/folded originals first by cluster_unique_posts DESC then news_updated_at DESC; leftovers fill remaining seats. Metrics unavailable (X API credits exhausted).",
+  "generated_at": "2026-12-20T01:50:00Z",
+  "source": "X News clusters (search_news) + official posts / company blogs",
+  "metrics_note": "get_usage_credits total_balance=0 prepaid_balance=-0.21; likes/bookmarks/reposts/quotes/impressions not retrieved. Ranked by distinct post_id in cluster, then recency, then original blog. Unique is distinct post_id, never raw list length of 10.",
+  "credits": {
+    "total_balance": 0,
+    "prepaid_balance": -0.21
+  },
+  "theme": "swarm coordination (Capy Swarms, nanoclimb) + labs putting agents on hardware/kernels (OpenAI×Etched) + agent-run businesses and research (Vending-Bench 3, Armstrong archives) + video/coding harness GA (Cutroom, Claude Code MCP skills)",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "OpenAI × Etched：用定制内核把 Kimi K3 Gated MLA 推到 97% roofline",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-20T00:23:28.000Z",
+      "author": "OpenAI",
+      "handle": "OpenAI",
+      "post_url": "https://x.com/OpenAI/status/2134053666172940345",
+      "news_url": "https://x.com/i/trending/2134062127623414043",
+      "blog_url": "https://openai.com/index/faster-inference-with-etched/",
+      "news_id": "2134062127623414043",
+      "note": "12-18 original missed 12-19 board; folded. Company-reported 97% roofline in 28h on Kimi K3 Gated MLA; DeepSeek-V3.1 decode +116% at C=256. Kernel/compiler work in the serving path, not a new agent product."
+    },
+    {
+      "rank": 2,
+      "title": "Claude Code v2.1.353：MCP 技能正式 GA（beta 自 2.1.332）",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-19T08:25:02.000Z",
+      "author": "Anthropic",
+      "handle": "AnthropicAI",
+      "post_url": "https://x.com/claude/status/2134137147053727986",
+      "news_url": "https://x.com/i/trending/2134025554474975445",
+      "blog_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "news_id": "2134025554474975445",
+      "note": "Dec 18 changelog. Incremental to Claude Code, but first GA of MCP skills after beta in 2.1.332. Changelog treated as original."
+    },
+    {
+      "rank": 3,
+      "title": "Capy Swarms：8,121 台机器上 104,397 场审计会话，890 个带 PoC 的漏洞",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-19T08:14:28.000Z",
+      "author": "Capy",
+      "handle": "capydotai",
+      "post_url": "https://x.com/capydotai/status/2134161877567692983",
+      "news_url": "https://x.com/i/trending/2134095641647239460",
+      "blog_url": "https://capy.ai/blog/introducing-capy-swarms",
+      "news_id": "2134095641647239460",
+      "note": "12-17 original missed 12-18/12-19 boards; folded. Company changelog: 117.9B tokens, 94.6% maintainer confirm on ruled findings. News cluster said 990; original says 890 with working PoCs."
+    },
+    {
+      "rank": 4,
+      "title": "OpenAI Cutroom：内部 Frame.io 风格视频制作循环，经 MCP / Dots 接入",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-19T05:30:47.000Z",
+      "author": "Brent Schooley",
+      "handle": "chefbrent",
+      "post_url": "https://x.com/chefbrent/status/2134098397699231957",
+      "news_url": "https://x.com/i/trending/2134157803153485848",
+      "blog_url": "https://x.com/chefbrent/status/2134098397699231957",
+      "news_id": "2134157803153485848",
+      "note": "Oct 22 teaser leftover from earlier boards; Dec 19 is the first full walkthrough of the internal tool. Original is the X thread, no company blog yet."
+    },
+    {
+      "rank": 5,
+      "title": "Paradigm Swarm Scaling Laws / nanoclimb：$400 四 agent 小队打赢 $3,481 的 128 agent 群",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-19T04:38:16.000Z",
+      "author": "Paradigm",
+      "handle": "paradigm",
+      "post_url": "https://x.com/paradigm/status/2134060291562561814",
+      "news_url": "https://x.com/i/trending/2134095642091741468",
+      "blog_url": "https://www.paradigm.xyz/writing/swarm-scaling-laws",
+      "news_id": "2134095642091741468",
+      "note": "12-18 original missed 12-19 board; folded. Relays beat solos; $75k+ spend. Companion repo https://github.com/paradigmxyz/nanoclimb. Lab-reported, not peer-reviewed."
+    },
+    {
+      "rank": 6,
+      "title": "Sterling Labs：短信操作的个人对冲基金，$3000 万种子轮 / $1.25 亿估值",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-19T19:15:40.000Z",
+      "author": "Sterling Labs",
+      "handle": "sterlinglabs",
+      "post_url": "https://x.com/sterlinglabs/status/2134022267466285522",
+      "news_url": "https://x.com/i/trending/2134127275461460229",
+      "blog_url": "https://sterlinglabs.co/",
+      "news_id": "2134127275461460229",
+      "note": "12-18 original missed 12-19 board; folded. Company-reported $30M seed co-led by Lightspeed and Ribbit at $125M post-money. Research/monitor today: does not yet custody or place trades. Axios exclusive: https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing"
+    },
+    {
+      "rank": 7,
+      "title": "Andon Vending-Bench 3：双 agent 管一年自动售货，Astra $73,596 vs Fable $12,961",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-19T07:13:06.000Z",
+      "author": "Andon Labs",
+      "handle": "andon_labs",
+      "post_url": "https://x.com/andon_labs/status/2134108051481481279",
+      "news_url": "https://x.com/i/trending/2134119862318551413",
+      "blog_url": "https://andonlabs.com/evals/vending-bench-3",
+      "news_id": "2134119862318551413",
+      "note": "New original this window. Lab-scored long-horizon business eval; two-agent teams over a simulated year. Distinct from Andon's earlier MMM-Bench."
+    },
+    {
+      "rank": 8,
+      "title": "Anthropic Rattle：给 coding agent 做机械验证的研究预览（明确不维护）",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-20T00:42:09.000Z",
+      "author": "Anthropic",
+      "handle": "AnthropicAI",
+      "post_url": "https://x.com/AnthropicAI/status/2133975876870234409",
+      "news_url": "https://x.com/i/trending/2133962592116695094",
+      "blog_url": "https://github.com/anthropics/rattle",
+      "news_id": "2133962592116695094",
+      "note": "12-17 original missed 12-18/12-19 boards; folded. Research preview, not a maintained product. Verification layer for agent-written code."
+    },
+    {
+      "rank": 9,
+      "title": "Evan Armstrong：用 Claude agent 从宫廷/公证档案里挖出乔叟、弥尔顿、斯宾塞、伦勃朗记录",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-19T01:28:52.000Z",
+      "author": "Evan Armstrong",
+      "handle": "itsurboyevan",
+      "post_url": "https://x.com/itsurboyevan/status/2134016462935478569",
+      "news_url": "https://x.com/i/trending/2134095639097073744",
+      "blog_url": "https://www.gettheleverage.com/p/i-a-regular-dude-just-used-ai-to",
+      "news_id": "2134095639097073744",
+      "note": "12-18 Substack original missed 12-19 board; folded. Dedicated search cluster unique 6 (not 7). Author-reported ~14h / ~$180. Not peer-reviewed; 20+ scholars gave initial confirmation."
+    },
+    {
+      "rank": 10,
+      "title": "Thinking Machines TinkerBench：Agent 用 250 美元额度微调小模型（leftover 补位）",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-19T04:25:36.000Z",
+      "author": "Thinking Machines",
+      "handle": "thinkymachines",
+      "post_url": "https://x.com/thinkymachines/status/2134056624490938423",
+      "news_url": "https://x.com/i/trending/2134062125974999195",
+      "blog_url": "https://thinkingmachines.ai/news/tinkerbench",
+      "news_id": "2134062125974999195",
+      "note": "Yesterday honorable unique 6; still unique 6 today (no ~1.3× climb). Fills remaining seat as leftover with original. Same cluster as 12-19 honorable."
+    }
+  ],
+  "honorable": [
+    {
+      "title": "Orca：GitHub stars 冲到约 19.5 万，无新原创博客",
+      "cluster_unique_posts": 9,
+      "news_id": "2134144390901665952",
+      "blog_url": "https://github.com/stablyai/orca",
+      "news_updated_at": "2026-12-19T04:38:12.000Z",
+      "note": "High unique but no new original; stars milestone only."
+    },
+    {
+      "title": "NVIDIA Nemotron-Labs Cascade-3：面向 agentic coding 的开源 30B MoE",
+      "cluster_unique_posts": 6,
+      "news_id": "2134091159551262850",
+      "blog_url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+      "news_updated_at": "2026-12-19T03:57:03.000Z",
+      "note": "Generic model family (Cascade-3). Skipped from Top 10 per model-vs-agent rule; listed here because the pitch is agentic coding. Company-reported SWE Verified 75.7 / Terminal Bench 2.1 85.3."
+    },
+    {
+      "title": "Factory CVE Remediation Workstream leftover：unique 6，窗口外原文",
+      "cluster_unique_posts": 6,
+      "news_id": "2134035951785570414",
+      "blog_url": "https://factory.com/news/cve-remediation-workstream",
+      "news_updated_at": "2026-12-18T21:29:45.000Z",
+      "note": "Yesterday honorable; still unique 6, original outside today's new-original bar."
+    },
+    {
+      "title": "Perplexity for Engineering leftover：unique 7→5，原文未变",
+      "cluster_unique_posts": 5,
+      "news_id": "2133648031417606621",
+      "blog_url": "https://www.perplexity.ai/",
+      "news_updated_at": "2026-12-19T01:59:00.000Z",
+      "note": "Declined unique; leftover original unchanged (12-17 launch, 12-18 honorable)."
+    }
+  ],
+  "skipped": [
+    "Muse invite-code farming unique 10 cluster 2133813876462596400",
+    "OpenAI human oversight leftover unique 10 cluster 2134035953945596254 (same cluster as 12-19 #3)",
+    "Bionic leftover cluster 2134009666480771304",
+    "Gemini Helium generic model clusters 2133477130293989670 / 2134201810961244543",
+    "NVIDIA Nemotron Cascade 3 generic agentic-coding model (honorable only)",
+    "TermiX unique 7 cluster 2134290420007858555 mint/score-farming",
+    "FootballGPT unique 8 cluster 2134170604668600539 not an agent product",
+    "Wasp boarding-pass satire unique 10 cluster 2134151175574532376",
+    "Claude Duet leftover unique 6/7 clusters 2134192501565120803 / 2133756705989087584",
+    "Anthropic Institute leftover unique 7 cluster 2133905803316748455",
+    "Nous Hermes leftover unique 7 cluster 2134334198853062680",
+    "Hermes Mobile leftover unique 6 cluster 2133610550516998562",
+    "Tracebit leftover unique 7 cluster 2134340041753153770",
+    "Skydive leftover unique 10 cluster 2133290932464234716",
+    "IBM Bob meme unique 7 clusters 2133366376891076760 / 2134091157273788838",
+    "Claude Conjectures leftover new cluster 2134345994288705720 (12-17 original unchanged)",
+    "ChatGPT Marketing leftover unique 8 cluster 2134020370080391561",
+    "Orca unique 9 no new original (honorable)",
+    "Antigravity quota cluster 2134183214495469937 incremental"
+  ],
+  "dropped_2day_leftovers": [
+    {
+      "title": "Robinhood Cortex / Trading MCP",
+      "reason": "On 12-19 board; original unchanged; unique did not climb ~1.3×"
+    },
+    {
+      "title": "DexTutor",
+      "reason": "On 12-19 board cluster 2134077314229305503; original unchanged"
+    },
+    {
+      "title": "OpenAI human oversight of agents",
+      "reason": "On 12-19 board unique 10, same cluster 2134035953945596254"
+    },
+    {
+      "title": "LM Studio Bionic",
+      "reason": "On 12-19 board cluster 2134009666480771304; original unchanged"
+    },
+    {
+      "title": "TLA-ts",
+      "reason": "On 12-19 board; original unchanged"
+    },
+    {
+      "title": "ChatGPT Marketing agent",
+      "reason": "On 12-19 board unique 9, today unique 8 — declined"
+    },
+    {
+      "title": "Voyager Cloud",
+      "reason": "On 12-19 board; original unchanged"
+    },
+    {
+      "title": "Claude Conjectures",
+      "reason": "On 12-19 board; new cluster 2134345994288705720 but same 12-17 original"
+    },
+    {
+      "title": "Venice Lithos/Fabro",
+      "reason": "On 12-19 board; original unchanged"
+    },
+    {
+      "title": "Midcentury Matrix 3D",
+      "reason": "On 12-19 board cluster 2134014967049515152; original unchanged"
+    }
+  ]
+}
