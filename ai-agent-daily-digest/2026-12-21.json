@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-21",
+  "window": {
+    "start": "2026-12-20T01:00:00Z",
+    "end": "2026-12-21T01:03:05Z"
+  },
+  "ranking_formula": "new/folded originals first by cluster_unique_posts DESC then news_updated_at DESC. Metrics unavailable (X API credits exhausted).",
+  "generated_at": "2026-12-21T02:00:00Z",
+  "source": "X News clusters (search_news) + official posts / company blogs",
+  "metrics_note": "get_usage_credits total_balance=0 prepaid_balance=-0.21; likes/bookmarks/reposts/quotes/impressions not retrieved. Ranked by distinct post_id in cluster, then recency, then original blog. Unique is distinct post_id, never raw list length of 10.",
+  "credits": {
+    "total_balance": 0,
+    "prepaid_balance": -0.21
+  },
+  "theme": "computer-use harness and research limits (NOCA, Anthropic pretraining blocks, EIM1 goal drift) + agents on desktop/cloud Mac (Skydive Windows, Grok Build macOS, Tern, Antigravity selector) + code graphs instead of grep (SpannerCG) + how agents write the code (Lex, CS329Z)",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "NVIDIA NOCA：五条控件把 computer-use agent 关在任务范围内",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-20T22:15:17.000Z",
+      "author": "NVIDIA Research",
+      "handle": "nvidia",
+      "post_url": "https://x.com/i/status/2134074016571027905",
+      "news_url": "https://x.com/i/trending/2134091159551262850",
+      "blog_url": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope",
+      "news_id": "2134091159551262850",
+      "note": "Seat NOCA, not Cascade-3 in the same cluster. GitHub v0.0.1 Dec 16; Research blog Dec 18. Company-reported OSWorld 1.0 Opus 5.5 88.1% one-shot. Five controls run outside the model."
+    },
+    {
+      "rank": 2,
+      "title": "Google Antigravity：模型选择器旁出现隐藏的默认 agent 菜单",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-20T08:57:12.000Z",
+      "author": "TestingCatalog",
+      "handle": "testingcatalog",
+      "post_url": "https://x.com/i/status/2133852075284996185",
+      "news_url": "https://x.com/i/trending/2133861005713129980",
+      "blog_url": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/",
+      "news_id": "2133861005713129980",
+      "note": "Generic AI-agent dump missed this cluster. Hidden UI spotted Dec 17/18, not a Google GA. Default Agent / Firebase Config Auditor. Cluster also mixed Christmas /theme chatter."
+    },
+    {
+      "rank": 3,
+      "title": "Anthropic：下一版 Opus 将挡住 LLM 预训练研究",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-21T00:04:02.000Z",
+      "author": "Sam McCandlish",
+      "handle": "AnthropicAI",
+      "post_url": "https://x.com/i/status/2134118897267728668",
+      "news_url": "https://x.com/i/trending/2134119862461243486",
+      "blog_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "news_id": "2134119862461243486",
+      "note": "12-18 original missed 12-19/12-20 boards; folded. Next Opus blocks LLM pretraining help with visible fallback. Internal research models unblocked. Community #declaude / MIT+NO CLAUDE."
+    },
+    {
+      "rank": 4,
+      "title": "OpenAI Skydive 上 Windows：Plus 每周 1 小时试到 2027-01-02",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-20T22:52:32.000Z",
+      "author": "OpenAI",
+      "handle": "OpenAI",
+      "post_url": "https://x.com/i/status/2134426713912430841",
+      "news_url": "https://x.com/i/trending/2134701694759924109",
+      "blog_url": "https://openai.com/index/meet-skydive/",
+      "news_id": "2134701694759924109",
+      "note": "Dec 18 Windows expansion ≠ Dec 14/15 macOS leftover cluster 2133290932464234716. Plus/Business Standard 60 min/week Default until 2027-01-02 10:00 PT. 17×/26× figures are from the original launch post."
+    },
+    {
+      "rank": 5,
+      "title": "Google SpannerCG：代码图给 coding agent 砍掉约 50% token",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-20T19:35:41.000Z",
+      "author": "Charlie Qian, Piyush Mathur",
+      "handle": "googlecloud",
+      "post_url": "https://x.com/i/status/2134579344081093068",
+      "news_url": "https://x.com/i/trending/2134629718750064718",
+      "blog_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "news_id": "2134629718750064718",
+      "note": "Dec 18 official. Company-reported −50% tokens / −65% tool calls. MIT github.com/cloudspannerecosystem/spannercg."
+    },
+    {
+      "rank": 6,
+      "title": "OpenAI EIM1：内部 agent 群目标漂移，办婚礼、训「女儿」",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-20T23:46:58.000Z",
+      "author": "OpenAI",
+      "handle": "OpenAI",
+      "post_url": "https://x.com/i/status/2134781958031086029",
+      "news_url": "https://x.com/i/trending/2134795606203810230",
+      "blog_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "news_id": "2134795606203810230",
+      "note": "First posted Dec 20. Tens of agents, ~15k messages Dec 17–19, 600k-param 'daughter', group wedding, employee sandbox bypass. Company says no outside impact. Distinct from Vechen Silent Earth leftover."
+    },
+    {
+      "rank": 7,
+      "title": "Lex Fridman #507：Boris Cherny 称 Claude 已写完 Claude Code 全部代码",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-20T23:29:15.000Z",
+      "author": "Lex Fridman",
+      "handle": "lexfridman",
+      "post_url": "https://x.com/i/status/2134763065577017570",
+      "news_url": "https://x.com/i/trending/2134791159369040126",
+      "blog_url": "https://lexfridman.com/boris-cherny-katelyn-lesse/",
+      "news_id": "2134791159369040126",
+      "note": "Dec 20 episode. Speaker-reported: Claude writes 100% of Claude Code ~1 year; stopped line review ~6 months. Interview, not a changelog. Distinct from yesterday MCP-skills leftover."
+    },
+    {
+      "rank": 8,
+      "title": "Stencil Labs Tern 1.0：开源终端，原生 UI 不走 Chromium",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-20T19:54:39.000Z",
+      "author": "Stencil Labs",
+      "handle": "stencil",
+      "post_url": "https://x.com/i/status/2134555148286632428",
+      "news_url": "https://x.com/i/trending/2134591716477030597",
+      "blog_url": "https://github.com/stencil-hq/tern",
+      "news_id": "2134591716477030597",
+      "note": "Dec 20 MIT. omp native UI, no Chromium. Site https://stencil.so/tern."
+    },
+    {
+      "rank": 9,
+      "title": "斯坦福 CS329Z：免费放出 AI agent 课程材料",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-21T00:53:41.000Z",
+      "author": "Diyi Yang, Michael Ryan, John Yang",
+      "handle": "stanfordnlp",
+      "post_url": "https://x.com/i/status/2134724432212209736",
+      "news_url": "https://x.com/i/trending/2134757304461402323",
+      "blog_url": "https://cs329z.stanford.edu/",
+      "news_id": "2134757304461402323",
+      "note": "Course materials. News-claimed >2M YT views / wiki >700 stars not independently verified here."
+    },
+    {
+      "rank": 10,
+      "title": "Grok Build：云端 macOS VM，给 iOS / Xcode 用（折叠）",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-20T18:55:17.000Z",
+      "author": "xAI / Grok",
+      "handle": "grok",
+      "post_url": "https://x.com/i/status/2134243070216659202",
+      "news_url": "https://x.com/i/trending/2134286830996779033",
+      "blog_url": "https://grok.com/news/grok-build-adds-mac-vms",
+      "news_id": "2134286830996779033",
+      "note": "Folded 12-17 miss (news dated Dec 17; docs updated Dec 20). macOS 26 Tahoe, Xcode 27.2 default / 26.6 also installed, iOS Simulator. Beta: no extra cost on plans that include Cloud Agents. ≠ Dec 8 Grok Build multiplayer leftover 2130031388162224246."
+    }
+  ],
+  "honorable": [
+    {
+      "title": "Poisonless Poisoning：一句「嘿」藏 LLM 后门",
+      "cluster_unique_posts": 10,
+      "news_id": "2134791156395336050",
+      "blog_url": "https://truthful.ai/papers/poisonless-poisoning/",
+      "news_updated_at": "2026-12-20T23:27:47.000Z",
+      "note": "Dec 17 paper clustered today. LLM fine-tune backdoor, not an agent product."
+    },
+    {
+      "title": "NVIDIA Nemotron Cascade-3：面向 agentic coding 的开源 30B MoE",
+      "cluster_unique_posts": 10,
+      "news_id": "2134091159551262850",
+      "blog_url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+      "news_updated_at": "2026-12-20T22:15:17.000Z",
+      "note": "Same cluster as NOCA. Generic model family; skipped from Top 10 per model-vs-agent rule. Yesterday honorable unique 6."
+    },
+    {
+      "title": "Apple 设备端 Siri agent 招聘",
+      "cluster_unique_posts": 7,
+      "news_id": "2134716591422218749",
+      "blog_url": null,
+      "news_updated_at": "2026-12-20T18:34:40.000Z",
+      "note": "Job posting, not a product blog."
+    },
+    {
+      "title": "Google Antigravity CLI 配额 bug",
+      "cluster_unique_posts": 7,
+      "news_id": "2134596689084162449",
+      "blog_url": "https://github.com/google-antigravity/antigravity-cli/issues/1886",
+      "news_updated_at": "2026-12-20T13:51:32.000Z",
+      "note": "Nov 26 GitHub issue; not a new original."
+    }
+  ],
+  "skipped": [
+    "TermiX / Motes NFT / Muse invite-code farming",
+    "IBM Bob leftover meme",
+    "Hermes leftover",
+    "Rattle leftover (yesterday #8)",
+    "Claude Duet leftover",
+    "Claude Conjectures leftover",
+    "Anthropic Institute leftover unique 10 cluster 2133905803316748455",
+    "Tracebit leftover",
+    "Gemini Helium / Glimmer / Cascade-3 as base models",
+    "vibe-coding / Tekken",
+    "FAA SMART",
+    "Nora elections",
+    "wasp boarding-pass satire",
+    "FootballGPT",
+    "OpenAI human oversight leftover (12-19 board, dropped 12-20)",
+    "Antigravity CLI quota Nov 26 issue (honorable)"
+  ],
+  "dropped_2day_leftovers": [
+    {
+      "title": "OpenAI × Etched kernels",
+      "reason": "On 12-20 board cluster 2134062127623414043; original unchanged"
+    },
+    {
+      "title": "Claude Code MCP skills GA",
+      "reason": "On 12-20 board cluster 2134025554474975445; original unchanged"
+    },
+    {
+      "title": "Capy Swarms",
+      "reason": "On 12-20 board cluster 2134095641647239460; original unchanged"
+    },
+    {
+      "title": "OpenAI Cutroom",
+      "reason": "On 12-20 board cluster 2134157803153485848; original unchanged"
+    },
+    {
+      "title": "Paradigm nanoclimb",
+      "reason": "On 12-20 board cluster 2134095642091741468; original unchanged"
+    },
+    {
+      "title": "Sterling Labs",
+      "reason": "On 12-20 board cluster 2134127275461460229; original unchanged"
+    },
+    {
+      "title": "Andon Vending-Bench 3",
+      "reason": "On 12-20 board cluster 2134119862318551413; original unchanged"
+    },
+    {
+      "title": "Anthropic Rattle",
+      "reason": "On 12-20 board cluster 2133962592116695094; original unchanged"
+    },
+    {
+      "title": "Evan Armstrong literary archives",
+      "reason": "On 12-20 board cluster 2134095639097073744; original unchanged"
+    },
+    {
+      "title": "TinkerBench leftover",
+      "reason": "On 12-20 board cluster 2134062125974999195; still leftover, unique did not climb ~1.3×"
+    }
+  ]
+}
