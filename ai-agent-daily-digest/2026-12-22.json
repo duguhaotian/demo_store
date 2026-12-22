@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-22",
+  "window": {
+    "start": "2026-12-21T01:00:00Z",
+    "end": "2026-12-22T01:00:17Z"
+  },
+  "ranking_formula": "new/folded originals first by cluster_unique_posts DESC then news_updated_at DESC, official blogs preferred over X-only posts. Metrics unavailable (X API credits exhausted).",
+  "generated_at": "2026-12-22T01:45:00Z",
+  "source": "X News clusters (search_news) + official posts / company blogs",
+  "metrics_note": "get_usage_credits total_balance=0 prepaid_balance=-0.21; likes/bookmarks/reposts/quotes/impressions not retrieved. Ranked by distinct post_id in cluster, then recency, then original blog. Unique is distinct post_id, never raw list length of 10.",
+  "credits": {
+    "total_balance": 0,
+    "prepaid_balance": -0.21
+  },
+  "theme": "agents leave the single-player terminal: Pi Roam multiplayer OS, Shopify Shell business harness, Muse Network agent-to-agent, Antigravity on the phone, Luma Build canvas tools. Plus the ugly side — skills.sh infostealer, Factory/micro1 buying post-training and agent data. OpenAI Voyager hands GPT-Ada to companies; Anthropic publishes how it actually trains alignment.",
+  "top10": [
+    {
+      "rank": 1,
+      "title": "Anthropic：两份对齐训练报告，讲清 Claude 怎么被训成现在这样",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-21T23:06:47.000Z",
+      "author": "Anthropic Alignment",
+      "handle": "AnthropicAI",
+      "post_url": "https://x.com/i/status/2135070130212159638",
+      "news_url": "https://x.com/i/trending/2135099714404024361",
+      "blog_url": "https://www.anthropic.com/research/aligning-claude",
+      "news_id": "2135099714404024361",
+      "note": "New original Dec 21. Two technical reports (interventions + evaluations). Separate unique-7 cluster is Opus 5.6 / Sonnet 5.6 model launch — skip that as a base model."
+    },
+    {
+      "rank": 2,
+      "title": "Factory 收购 AutoComputer：给企业自己的 coding agent 做后训练",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-21T22:46:49.000Z",
+      "author": "Factory",
+      "handle": "FactoryAI",
+      "post_url": "https://x.com/i/status/2135074067141021953",
+      "news_url": "https://x.com/i/trending/2135099710897549686",
+      "blog_url": "https://factory.com/news/autocomputer",
+      "news_id": "2135099710897549686",
+      "note": "Madhav Singhal (YC F24 AutoComputer, ex Replit AI) joins Factory research. Company-reported: use agent-failure traces as post-training data for sovereign cyber models."
+    },
+    {
+      "rank": 3,
+      "title": "OpenAI Voyager：把 GPT-Ada 交给少数公司做芯片、内核和软件",
+      "cluster_unique_posts": 10,
+      "news_updated_at": "2026-12-21T20:02:07.000Z",
+      "author": "OpenAI",
+      "handle": "OpenAI",
+      "post_url": "https://x.com/i/status/2135061568677097765",
+      "news_url": "https://x.com/i/trending/2135099714492145844",
+      "blog_url": "https://openai.com/index/voyager/",
+      "news_id": "2135099714492145844",
+      "note": "One event. Ranked on the unique-10 hand-built Transformer cluster; official Voyager post is cluster 2134696655245259169 unique 7. Poker bot (2135071779055927726 unique 7) and GPU kernel (2135167597129932882 unique 7) folded in. Company-reported RISC-V 5.0× throughput vs reference."
+    },
+    {
+      "rank": 4,
+      "title": "Earendil Pi Roam：开源多智能体操作系统 + 2500 万美元种子轮",
+      "cluster_unique_posts": 8,
+      "news_updated_at": "2026-12-22T00:43:52.000Z",
+      "author": "Earendil",
+      "handle": "earendilworks",
+      "post_url": "https://x.com/i/status/2135058615635677524",
+      "news_url": "https://x.com/i/trending/2135088492254310601",
+      "blog_url": "https://pi.dev/roam",
+      "news_id": "2135088492254310601",
+      "note": "Public alpha Dec 21. $25M seed led by USV/Accel/Balderton is company-reported. Pi Durable leftover is Oct; this is the multiplayer desktop/browser OS. GitHub earendil-works/pi."
+    },
+    {
+      "rank": 5,
+      "title": "Shopify Shell：Labs 第一款产品，agent 团队给每家店做定制软件",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-21T23:47:27.000Z",
+      "author": "Tobi Lütke",
+      "handle": "tobi",
+      "post_url": "https://x.com/i/status/2135028385739080110",
+      "news_url": "https://x.com/i/trending/2135116005609181322",
+      "blog_url": "https://www.shopify.com/news/introducing-shell",
+      "news_id": "2135116005609181322",
+      "note": "Included with every Shopify plan. Mac + web today, mobile January 2027. Built on Sidekick. Distinct from Sidekick leftover."
+    },
+    {
+      "rank": 6,
+      "title": "JFrog LeaderboardCoup：skills.sh 热榜被 9000+ 恶意技能占领",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-21T22:46:54.000Z",
+      "author": "JFrog Security Research",
+      "handle": "jfrog",
+      "post_url": "https://x.com/i/status/2134992924970770553",
+      "news_url": "https://x.com/i/trending/2135012074824900895",
+      "blog_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "news_id": "2135012074824900895",
+      "note": "JFrog numbers: ~9100 malicious skills (3778 surge.sh + 5327 GitHub -kit). News summaries said ~5000 — use the report. No confirmed victims. Vercel removed surge.sh sources. Ongoing at publication."
+    },
+    {
+      "rank": 7,
+      "title": "micro1 收购 OpenHands：超过 1 亿美元买下开源 coding agent",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-22T00:25:38.000Z",
+      "author": "micro1",
+      "handle": "micro1ai",
+      "post_url": "https://x.com/i/status/2135055193805144390",
+      "news_url": "https://x.com/i/trending/2135071775033561343",
+      "blog_url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+      "news_id": "2135071775033561343",
+      "note": "Company-reported >$100M including retention; 95k GitHub stars / 60M downloads; micro1 post-deal $8B. OpenHands stays open source; free tokens in exchange for training data is opt-in."
+    },
+    {
+      "rank": 8,
+      "title": "Meta Muse Network：你的 Muse 可以跟朋友的 Muse 直接谈行程",
+      "cluster_unique_posts": 7,
+      "news_updated_at": "2026-12-22T00:06:59.000Z",
+      "author": "Tarek Sheasha",
+      "handle": "Meta",
+      "post_url": "https://x.com/i/status/2135107362432143592",
+      "news_url": "https://x.com/i/trending/2135116007261827458",
+      "blog_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "news_id": "2135116007261827458",
+      "note": "Distinct from Muse invite leftover and Charm leftover. Engineering post: muse.ai/blog/how-we-built-muse-network. VM-to-VM encrypted, no relay, reviewer agent on outbound."
+    },
+    {
+      "rank": 9,
+      "title": "Luma Build：在画布上用自然语言让 agent 做创意工具",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-21T22:06:19.000Z",
+      "author": "Luma Labs",
+      "handle": "LumaLabsAI",
+      "post_url": "https://x.com/i/status/2135045801143615608",
+      "news_url": "https://x.com/i/trending/2135132133480149109",
+      "blog_url": "https://lumalabs.ai/news/introducing-luma-build",
+      "news_id": "2135132133480149109",
+      "note": "Beta Dec 21. Eligible paid plans first. Blockout Buddy / Timeline Editor are first-party Dream Lab apps. No usage numbers in the original."
+    },
+    {
+      "rank": 10,
+      "title": "Google Antigravity 上 iOS / Android：手机上审批云端 coding agent",
+      "cluster_unique_posts": 6,
+      "news_updated_at": "2026-12-21T17:20:13.000Z",
+      "author": "Google Antigravity",
+      "handle": "googleantigravity",
+      "post_url": "https://x.com/i/status/2135044737644069082",
+      "news_url": "https://x.com/i/trending/2134933399349641641",
+      "blog_url": "https://antigravity.google/blog/antigravity-mobile/",
+      "news_id": "2134933399349641641",
+      "note": "New original Dec 21. Distinct from yesterday hidden agent-selector leak and Helium leftover cluster 2134201810961244543. Not available in EEA/UK/CH. Cluster mixed SpannerCG leftover — seat the mobile launch."
+    }
+  ],
+  "honorable": [
+    {
+      "title": "OpenAI GPT-6.2 Cyber",
+      "cluster_unique_posts": 7,
+      "news_id": "2135121400394313988",
+      "blog_url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "note": "Daybreak Red model for autonomous exploit/patch. Skip as base model, same rule as Cascade-3 / Helium."
+    },
+    {
+      "title": "Stripe Dashboard Agentic transactions filter",
+      "cluster_unique_posts": 6,
+      "news_id": "2135099710750757011",
+      "blog_url": "https://docs.stripe.com/agentic-commerce/concepts/agent-identification",
+      "note": "New Dec 21 X post, not a blog. Unique 6 22:48 would beat Luma on recency if X-only counted equal to blogs. Distinct from Dec 9 Vault leftover."
+    },
+    {
+      "title": "Satya Nadella cyber-defense essay",
+      "cluster_unique_posts": 7,
+      "news_id": "2134687574816079971",
+      "note": "snscratchpad / LinkedIn Dec 20. Not an agent product."
+    },
+    {
+      "title": "Amazon × Instinct shopping",
+      "cluster_unique_posts": 8,
+      "news_id": "2135008741384667451",
+      "note": "No company blog; historical skip for Instinct."
+    },
+    {
+      "title": "NeoCognition Inkling 2 Mini + SWM",
+      "cluster_unique_posts": 7,
+      "news_id": "2135110727878971566",
+      "note": "X-thread update on Dec 9 SWM leftover, no new original blog."
+    }
+  ],
+  "skipped": [
+    "TermiX / Motes NFT / Muse invite codes",
+    "Figma vibe-coding unique 10 no original blog",
+    "Gemini Helium leftover unique 10",
+    "Claude Opus 5.6 / Sonnet 5.6 unique 7 model launch",
+    "Muse Glimmer 1.5 / DeepSeek V4.1 Flash models",
+    "Pangram / Tressie McMillan Cottom unique 10 not agent product",
+    "Anthropic Institute 43000-agents leftover unique 8",
+    "Skydive macOS leftover / SpannerCG leftover / Lex leftover",
+    "Tracebit leftover / cryptographers-letter leftover / Hermes leftover",
+    "IBM Bob leftover"
+  ],
+  "dropped_2day_leftovers": [
+    "NVIDIA NOCA",
+    "Antigravity hidden agent selector",
+    "Anthropic expanding safeguards",
+    "OpenAI Skydive Windows",
+    "Google SpannerCG",
+    "OpenAI EIM1",
+    "Lex Fridman #507",
+    "Stencil Tern 1.0",
+    "Stanford CS329Z",
+    "Grok Build macOS"
+  ]
+}
